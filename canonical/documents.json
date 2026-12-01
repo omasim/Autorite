@@ -1,5 +1,19 @@
 [
   {
+    "key": "cycle03-entry-readiness-audit-2026-12-01",
+    "path": "research/preparation/CYCLE03_ENTRY_READINESS_AUDIT_2026-12-01.md",
+    "title": "Cycle 03 entry readiness audit — 2026-12-01",
+    "category": "Research packages",
+    "summary": "Current gate-by-gate audit of the preparation-only Cycle 03 proposal, binding the latest repository and public review evidence while recording the outstanding supplemental-review and entry-decision gates.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Entry readiness audit",
+    "recommended": true
+  },
+  {
     "key": "finite-lineage-supplemental-review-request-2026-10-21",
     "path": "research/preparation/FINITE_LINEAGE_SUPPLEMENTAL_REVIEW_REQUEST_2026-10-21.md",
     "title": "Cycle 03 — supplemental engineering review request",

@@ -1,0 +1,33 @@
+# Cycle 03 entry readiness audit — 2026-12-01
+
+**Status: preparation only.** This is a current gate audit, not an entry decision. Cycle 03 remains unopened. It does not register a Test or package, freeze candidate inputs or source, allocate execution resources, generate candidate data or answers, or authorize a research run.
+
+## Evidence cutoff
+
+- Repository head: `5ae4f49cfa353cb72549e04168f2bf1bf10544d7` (`codex/record-sites-v74-v73-local-date`); working tree was clean at audit.
+- PR #153 is open and draft at that head. Its latest full GitHub Actions run, `39528430411`, completed successfully, including the Linux cgroups v2 synthetic stress job. The PR review/comment record contains no supplemental reviewer response.
+- Current production Sites reported `autorite.org` v97 and `autorite.net` v96.
+- The published supplemental engineering bundle SHA-256 is `697553eaa9331a93b059f88b342dea106b21de8d969d7dbacd64c3563a7378a9`. The row-bound clarification SHA-256 is `b1407596a0af9b666f7e20be4144e6991f0f1a80c81be7164cf67332e7f39895`.
+- The only recorded human/external review is dated 2026-10-18. It reviewed the original draft SHA-256 `973ed516dc3e495002fea4ff320d2d8b084d2271112217c42aa8226e3fb66db7` and returned **revise and return** with targeted engineering gates.
+
+## Gate dispositions
+
+| Entry gate | Current evidence | Disposition |
+| --- | --- | --- |
+| External review and provenance | The original review is recorded as supplied by an anonymous industry systems engineer; identity, organization, and role are not independently verified. No supplemental response to the 2026-10-21 exact-hash packet is recorded. | **OPEN.** Obtain a written supplemental disposition on the exact materials, with review date, independence/conflict statement, exact hashes, and an auditable confidential identity/organization attestation to the decision-maker. Public anonymity may be retained. |
+| Decision value and scope | The original reviewer found concrete operational value for both `FULL` and `TOPOLOGY_STATE`, within the finite declared scope. | **PARTIAL.** This supports the original draft, but the updated implementation and row-bound clarification still need the supplemental exact-hash disposition. |
+| Construction, state alignment, and overlap | The original reviewer accepted the eight templates, three-value bound, cross-case A/B/C alignment, and D/L/R/O approach, while requiring deterministic symmetric-merge handling. The draft defines deterministic restricted-growth-string enumeration and stable ID-based ordering; the answer-free design check records 55 partitions and the corrected overlap arithmetic. | **PARTIAL.** Bind the exact current design hashes in the supplemental review and record the reviewer’s final acceptance of the overlap/motif-reuse and determinism rules. |
+| Prior-art boundary | The original reviewer accepted the selective search as sufficient to proceed, provided claims avoid foundational novelty. The draft expressly limits the contribution and does not claim novelty clearance. | **PARTIAL.** Preserve these limits. Reopen targeted prior-art work only if the supplemental reviewer requests it; no broad novelty claim is supported. |
+| Independent truth and implementation | Producer, verifier, bounded writer, and supervisor are separately implemented. The 55-case answer-free producer→verifier→writer pipeline passed on Linux under cgroups v2 with a 512 MiB memory ceiling and swap disabled; the recorded cgroup peak was 62,435,328 bytes with no OOM event. | **TECHNICAL EVIDENCE PRESENT; REVIEW OPEN.** The reviewer must assess the current exact hashes and confirm the verifier’s bounded state retention and full-process-tree evidence. No candidate corpus or answer-bearing output was involved. |
+| Output, resources, and failure controls | File, descriptor, CPU, deadline, process-group, and deterministic-hash-seed controls are recorded and tested. The 1,077,936-row placeholder stream exercises the configured defensive writer cap. The separate row-bound note derives a conservative semantic upper bound of 547,086; it does not claim this smaller bound is attainable. Host suspension and real filesystem/metadata exhaustion are not established by synthetic fault injection. | **PARTIAL / REVIEW OPEN.** The supplemental reviewer must accept the cap-test separation or specify feasible additional evidence, assess memory/resource limits and environmental caveats, and identify any required revisions. A semantic workload at 1,077,936 rows must not be required: the registered projection/query rules make that count impossible. |
+| Cycle opening scope | No Cycle 03 manifest or entry decision exists. The entry template leaves the obligation denominator, package status, and exact preparation actions pending. | **OPEN.** The authorized decision-maker must set the approved question/scope, obligation denominator, opening state, and preparation-only actions, preserving the Cycle 02 PUBLISHED close anchor. |
+| Run authorization boundary | The entry template distinguishes opening for preparation from candidate generation and execution. No Test, source/input freeze, resource commitment, or run authorization is recorded. | **READY TO STATE IN THE DECISION.** Opening for preparation must remain separate from a later Test registration, hash-bound source/input freeze, resource preflight, actual pre-execution checkpoint, and separate run authorization. |
+
+## Required next actions
+
+1. Obtain and record the supplemental reviewer’s disposition on the exact-hash packet, including the reviewer’s answer on the 55-case/process-tree evidence, the 547,086 conservative bound versus the configured placeholder cap, verifier memory scaling, remaining environmental limits, and any conditions.
+2. Complete and verify the confidential reviewer provenance attestation with the authorized decision-maker while preserving public anonymity if requested.
+3. Resolve every reviewer condition. If the reviewer requests more semantic or environmental evidence, define and review a feasible control-blind procedure before running it; do not use candidate inputs or inspect candidate answers.
+4. Have the authorized decision-maker choose the Cycle 03 question/scope, obligation count, package status, and explicitly permitted preparation work. Then complete, hash, and sign the separate entry decision while preserving the Cycle 02 close anchor.
+
+Until those actions are complete, do not create a Cycle 03 manifest, register a Test, freeze candidate inputs or execution sources, commit research resources, generate candidate data/answers, or run the research pipeline.

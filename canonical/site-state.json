@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-21",
+  "updated_at": "2026-12-01",
   "phase": "Cycle 02 PUBLISHED: all nine obligations accepted; RP006 remains within its finite scope and Cycle 03 is not open",
   "cycle": {
     "number": "02",
@@ -111,8 +111,8 @@
   "changes": [
     [
       "2026-10-21",
-      "Semantic conflict-row bound clarified for Cycle 03 supplemental review",
-      "The post-review 55-case producer-verifier-writer pipeline passed under Linux cgroups v2 with a 512 MiB hard memory limit and swap disabled. A hash-bound clarification shows that 1,077,936 is a conservative defensive writer ceiling, while registered RP004/RP006 semantics give a conservative conflict-row upper bound of 547,086; the smaller bound is not claimed attainable. The supplemental reviewer is asked to assess the updated implementation and this distinction. Reviewer identity and organization remain unverified; Cycle 03 is unopened and no candidate data or answers have been generated."
+      "Cycle 03 entry gates audited; supplemental review remains pending",
+      "A current gate-by-gate audit records the post-review 55-case producer-verifier-writer pipeline passing under Linux cgroups v2 with a 512 MiB ceiling and swap disabled, and distinguishes the 1,077,936-row defensive writer cap from the conservative 547,086-row semantic upper bound. No supplemental reviewer disposition or confidential provenance attestation is recorded. Cycle 03 remains unopened; no Test, source/input freeze, resource commitment, candidate data or answers, or research run is authorized."
     ],
     [
       "2026-10-18",

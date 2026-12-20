@@ -9,6 +9,7 @@
 - Decision-maker Ömer Asım Öztürk, project owner
 - Cycle 02 status PUBLISHED at 9/9
 - Proposed disposition OPEN FOR PREPARATION
+- Package status no new package registered at preparation entry; `RP-007` is provisional text only
 - Evidence cutoff commit `cb8566b5b175fa72f76772d1f9f8b9c5233cf47f`
 
 ### Reviewer-policy waiver authorized by the decision-maker
@@ -69,7 +70,7 @@ This preparation decision would not authorize authoring or freezing the proposed
 
 ## Required sign-off before activation
 
-- Decision-maker approval of the narrow reviewer-policy waiver and its disclosure
+- Formal recording of the user-approved narrow reviewer-policy waiver and its disclosure
 - Decision-maker approval or revision of the nine-item denominator and obligation descriptions
 - Decision-maker approval of the proposed finite question and preparation-only work
 - Final Decision ID and date

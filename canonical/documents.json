@@ -1,5 +1,19 @@
 [
   {
+    "key": "proposed-decision-0024-rp007-candidate-input-preparation",
+    "path": "docs/decisions/PROPOSED_DECISION_0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
+    "title": "Proposed Decision 0024 — RP-007 candidate-input preparation",
+    "category": "Research packages",
+    "summary": "Discussion draft seeking owner approval for answer-free candidate-input authoring and source/input freeze preparation. It is not an authorization. Cycle 03 stays at 6/9 and no research run is approved.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Proposed decision · approval pending",
+    "recommended": true
+  },
+  {
     "key": "cycle03-preparation-entry-decision",
     "path": "docs/decisions/DECISION-0023_CYCLE03_PREPARATION_ENTRY.md",
     "title": "Decision 0023 — Open Cycle 03 for preparation",

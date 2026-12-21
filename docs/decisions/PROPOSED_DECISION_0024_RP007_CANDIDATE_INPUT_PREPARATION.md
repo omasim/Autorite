@@ -1,10 +1,10 @@
 # Proposed Decision 0024 — Author RP-007 candidate inputs for review
 
-**Status:** DRAFT — project-owner approval pending  
+**Status:** SUPERSEDED — accepted by D-0024 at SHA-256 `0cc482bcb3f491a8a15efea0eb89704fcdddca6e665b475a58bc890bb4b7d2e7`  
 **Decision-maker:** Not recorded  
 **Date:** Proposed 2026-12-21
 
-This is a proposed authorization only. It does not take effect by publication, PR approval, or the word “continue.” Cycle 03 remains at 6/9 until the project owner explicitly accepts or replaces this proposal.
+This is the historical proposal text. The project owner accepted these exact bytes by hash in `docs/decisions/DECISION-0024_RP007_CANDIDATE_INPUT_PREPARATION.md`. The accepted decision is authoritative.
 
 ## Proposed decision
 
@@ -22,6 +22,6 @@ The proposed corpus is a finite challenge fixture. It does not establish populat
 
 The preparation-only reviewer waiver in D-0023 remains limited to its recorded scope. This proposal does not describe an AI review as an external or human review.
 
-## Acceptance record
+## Historical acceptance record
 
-To accept, the project owner must replace this draft with a dated decision naming the decision-maker, state the accepted scope and boundaries, and identify this proposal’s final file hash. Until then, the file is a discussion draft and no candidate inputs may be created under it.
+The project owner accepted these exact proposal bytes by SHA-256 in D-0024 on 2026-12-21. D-0024 is the authoritative accepted decision. This historical proposal file is retained for provenance and does not authorize any additional action beyond D-0024.

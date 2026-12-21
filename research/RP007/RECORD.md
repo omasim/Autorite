@@ -15,6 +15,7 @@
     "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md",
     "research/RP007/PROTOCOL_V1.md",
     "cycles/cycle-03/reviews/CYCLE03_INDEPENDENT_TRUTH_REVIEW_001.md",
+    "cycles/cycle-03/reviews/CYCLE03_RESOURCE_REVIEW_001.md",
     "research/preparation/CYCLE03_PRIOR_ART_ADDENDUM_2026-12-21.md",
     "research/preparation/FINITE_LINEAGE_AI_SUPPLEMENTAL_REVIEW_2026-12-19.md",
     "research/preparation/FINITE_LINEAGE_SUPPLEMENTAL_REVIEW_REQUEST_2026-10-21.md",

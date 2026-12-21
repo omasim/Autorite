@@ -12,6 +12,7 @@
   "title": "Finite lineage transfer challenge",
   "source_refs": [
     "docs/decisions/DECISION-0023_CYCLE03_PREPARATION_ENTRY.md",
+    "docs/decisions/PROPOSED_DECISION_0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
     "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md",
     "research/RP007/PROTOCOL_V1.md",
     "cycles/cycle-03/reviews/CYCLE03_INDEPENDENT_TRUTH_REVIEW_001.md",

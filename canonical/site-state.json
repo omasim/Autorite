@@ -116,6 +116,11 @@
   "changes": [
     [
       "2026-12-21",
+      "Proposed D-0024 prepared for owner review",
+      "Drafts a separate, bounded authorization path for answer-free candidate-input preparation. It is pending owner approval, authorizes no inputs or run, and leaves Cycle 03 at 6/9."
+    ],
+    [
+      "2026-12-21",
       "Cycle 03 resource and supervision review completed",
       "Answer-free serializer and execution-guard controls passed. Resource ceilings are accepted as preparation limits, with host and filesystem limitations and the future exact preflight preserved. No resources were allocated for research execution."
     ],

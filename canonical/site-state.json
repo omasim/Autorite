@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-21",
-  "phase": "Cycle 03 OPEN for preparation at 5/9; RP-007 is PLANNED and no candidate data or research run is authorized",
+  "phase": "Cycle 03 OPEN for preparation at 6/9; RP-007 is PLANNED and no candidate data or research run is authorized",
   "cycle": {
     "number": "03",
     "title": "Finite Lineage Transfer Challenge",
@@ -21,7 +21,8 @@
       "construction",
       "prior-art",
       "protocol",
-      "independent-truth"
+      "independent-truth",
+      "resources"
     ]
   },
   "questions": [
@@ -113,6 +114,11 @@
     }
   ],
   "changes": [
+    [
+      "2026-12-21",
+      "Cycle 03 resource and supervision review completed",
+      "Answer-free serializer and execution-guard controls passed. Resource ceilings are accepted as preparation limits, with host and filesystem limitations and the future exact preflight preserved. No resources were allocated for research execution."
+    ],
     [
       "2026-12-21",
       "Cycle 03 truth-path review completed",

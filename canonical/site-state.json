@@ -1,32 +1,22 @@
 {
   "updated_at": "2026-12-20",
-  "phase": "Cycle 02 PUBLISHED: all nine obligations accepted; RP006 remains within its finite scope and Cycle 03 is not open",
+  "phase": "Cycle 03 OPEN for preparation at 0/9; RP-007 is PLANNED and no candidate data or research run is authorized",
   "cycle": {
-    "number": "02",
-    "title": "Query-relative Lineage Sufficiency",
-    "status": "PUBLISHED",
+    "number": "03",
+    "title": "Finite Lineage Transfer Challenge",
+    "status": "OPEN",
     "obligations": [
-      "RP006 package disposition",
-      "Actual pre-execution methods, graph and source checkpoint",
-      "Final forward/backward research graph validation",
-      "Synthesis Review",
-      "Foundation Review",
-      "What Changed",
-      "What Remains Open",
-      "Transition Record / Cycle 03 decision",
-      "Close bundle and knowledge snapshot"
+      "Approve the finite question, inquiry uses, claim limits, and cycle scope",
+      "Independently reproduce the 55 state partitions and workload arithmetic, then settle motif, overlap, and exclusion rules",
+      "Complete any targeted prior-art additions and retain narrow contribution language",
+      "Finalize the input, truth, projection, conflict, certificate, and failure-record contracts",
+      "Review producer/verifier separation, parsing paths, answer inventory, and independent replay",
+      "Accept resource bounds, output caps, supervision, and documented environmental limits",
+      "Prepare and review exact source and candidate-input hashes before any future execution decision",
+      "Register a Test and complete the actual pre-execution checkpoint under separate authorization",
+      "Independently review any later authorized result, publish limitations, and complete the Cycle close record"
     ],
-    "resolved_keys": [
-      "rp006",
-      "checkpoint-a",
-      "graph-review",
-      "synthesis",
-      "foundation",
-      "what-changed",
-      "what-open",
-      "transition",
-      "close-bundle"
-    ]
+    "resolved_keys": []
   },
   "questions": [
     [
@@ -106,9 +96,22 @@
       "cases": "Six known RP004 constructions; eight uniform whole-field masks; two exact inquiry families",
       "limit": "Closed for the six known cases and declared mask class only; no unseen-domain or bit-optimal conclusion.",
       "source": "research/RP006/RP006_OPERATIONAL_PROTOCOL.md"
+    },
+    {
+      "id": "RP007",
+      "title": "Finite lineage transfer challenge",
+      "question": "Do the RP006 whole-field mask classifications transfer to a new finite 55-variant set of four- and five-entity lineages?",
+      "cases": "Preparation only · 8 proposed topologies · 55 proposed state variants",
+      "limit": "No candidate corpus, Test, source/input freeze, research run, or population/general sufficiency claim is authorized.",
+      "source": "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md"
     }
   ],
   "changes": [
+    [
+      "2026-12-20",
+      "Cycle 03 opened for preparation at 0/9",
+      "D-0023 opens Cycle 03 for preparation and registers RP-007 as PLANNED. The project owner waives the additional external-human reviewer identity/provenance requirement for this preparation entry and accepts the recorded Codex AI assessment as supplemental technical review. The anonymous original reviewer remains unverified. No candidate data, Test registration, source/input freeze, execution resource commitment, or research run is authorized."
+    ],
     [
       "2026-12-20",
       "Cycle 03 supplemental engineering assessment published",
@@ -426,6 +429,6 @@
     ]
   ],
   "pilot_report": "/sources/rp002a-pilot-001/",
-  "next_step": "Obtain a supplemental exact-hash review of the post-review producer, verifier, writer and Linux supervisor changes; have the reviewer accept the separate placeholder test for the 1,077,936-row cap or request a semantic run that reaches it; and resolve the anonymous reviewer’s identity/institution under the entry-record rule, using a confidential auditable attestation if anonymity is retained. Then record a separate Cycle 03 entry decision. Cycle 03 remains unopened; no freeze, Test, candidate corpus or answers, resource commitment, or research run is authorized.",
-  "active_cycle_ref": "cycles/cycle-02/manifest.json"
+  "next_step": "Complete Cycle 03 preparation obligations without authoring or freezing candidate inputs. Before any research run, separately review and register a Test, bind exact source/input hashes, commit resource limits, complete the actual pre-execution checkpoint, and record an explicit run decision.",
+  "active_cycle_ref": "cycles/cycle-03/manifest.json"
 }

@@ -1,5 +1,19 @@
 [
   {
+    "key": "cycle03-preparation-entry-decision",
+    "path": "docs/decisions/DECISION-0023_CYCLE03_PREPARATION_ENTRY.md",
+    "title": "Decision 0023 — Open Cycle 03 for preparation",
+    "category": "Research packages",
+    "summary": "Opens Cycle 03 at 0/9 for bounded preparation, registers RP-007 as planned, and records the project owner's narrow reviewer-provenance waiver. No Test or research run is authorized.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Cycle 03 entry decision",
+    "recommended": true
+  },
+  {
     "key": "cycle03-entry-readiness-audit-2026-12-19",
     "path": "research/preparation/CYCLE03_ENTRY_READINESS_AUDIT_2026-12-19.md",
     "title": "Cycle 03 entry readiness audit — 2026-12-19",

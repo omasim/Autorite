@@ -1,0 +1,30 @@
+---
+{
+  "schema_version": "0.1",
+  "created_at": "2026-12-20",
+  "updated_at": "2026-12-20",
+  "relations": [
+    {"relation": "depends_on", "target": "D-0023"},
+    {"relation": "derived_from", "target": "RP-006"}
+  ],
+  "id": "RP-007",
+  "type": "ResearchPackage",
+  "title": "Finite lineage transfer challenge",
+  "source_refs": [
+    "docs/decisions/DECISION-0023_CYCLE03_PREPARATION_ENTRY.md",
+    "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md",
+    "research/preparation/FINITE_LINEAGE_AI_SUPPLEMENTAL_REVIEW_2026-12-19.md",
+    "research/preparation/FINITE_LINEAGE_SUPPLEMENTAL_REVIEW_REQUEST_2026-10-21.md",
+    "research/preparation/FINITE_LINEAGE_ROW_BOUND_2026-10-21.md",
+    "cycles/cycle-02/close/CYCLE02_CLOSE_BUNDLE.md"
+  ],
+  "aliases": ["RP007"],
+  "status": "PLANNED",
+  "question_refs": ["Q-3", "Q-4"],
+  "scope": "Preparation for a finite test of transfer of RP006 whole-field mask classifications across the two registered inquiry families to a proposed 55-variant set of newly authored four- and five-entity lineages. No population, universal, probabilistic, foundational-novelty, or bit-optimal claim is in scope.",
+  "protocol_ref": "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md",
+  "cycle_ref": "cycles/cycle-03/manifest.json"
+}
+---
+
+RP-007 is PLANNED for Cycle 03 preparation only. It derives its transfer question from the finite RP-006 whole-field mask classifications while proposing new four- and five-entity constructions. It has no Test, frozen candidate corpus, source/input freeze, execution resource commitment, or research result. The Cycle 03 entry decision D-0023 authorizes protocol and answer-free engineering preparation only.

@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.1",
+  "cycle_number": 3,
+  "title": "Finite Lineage Transfer Challenge",
+  "status": "OPEN",
+  "package_refs": ["RP-007"],
+  "obligations": [
+    {"key": "entry-scope", "description": "Approve the finite question, inquiry uses, claim limits, and cycle scope", "weight": 1, "resolved": false, "resolution": null, "evidence_refs": [], "decision_ref": null},
+    {"key": "construction", "description": "Independently reproduce the 55 state partitions and workload arithmetic, then settle motif, overlap, and exclusion rules", "weight": 1, "resolved": false, "resolution": null, "evidence_refs": [], "decision_ref": null},
+    {"key": "prior-art", "description": "Complete any targeted prior-art additions and retain narrow contribution language", "weight": 1, "resolved": false, "resolution": null, "evidence_refs": [], "decision_ref": null},
+    {"key": "protocol", "description": "Finalize the input, truth, projection, conflict, certificate, and failure-record contracts", "weight": 1, "resolved": false, "resolution": null, "evidence_refs": [], "decision_ref": null},
+    {"key": "independent-truth", "description": "Review producer/verifier separation, parsing paths, answer inventory, and independent replay", "weight": 1, "resolved": false, "resolution": null, "evidence_refs": [], "decision_ref": null},
+    {"key": "resources", "description": "Accept resource bounds, output caps, supervision, and documented environmental limits", "weight": 1, "resolved": false, "resolution": null, "evidence_refs": [], "decision_ref": null},
+    {"key": "source-input-freeze", "description": "Prepare and review exact source and candidate-input hashes before any future execution decision", "weight": 1, "resolved": false, "resolution": null, "evidence_refs": [], "decision_ref": null},
+    {"key": "test-and-preexecution", "description": "Register a Test and complete the actual pre-execution checkpoint under separate authorization", "weight": 1, "resolved": false, "resolution": null, "evidence_refs": [], "decision_ref": null},
+    {"key": "result-and-close", "description": "Independently review any later authorized result, publish limitations, and complete the Cycle close record", "weight": 1, "resolved": false, "resolution": null, "evidence_refs": [], "decision_ref": null}
+  ],
+  "close_decision_ref": null,
+  "snapshot_ref": null,
+  "publication_refs": []
+}

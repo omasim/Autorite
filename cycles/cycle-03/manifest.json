@@ -71,9 +71,14 @@
       "key": "resources",
       "description": "Accept resource bounds, output caps, supervision, and documented environmental limits",
       "weight": 1,
-      "resolved": false,
-      "resolution": null,
-      "evidence_refs": [],
+      "resolved": true,
+      "resolution": "completed",
+      "evidence_refs": [
+        "cycles/cycle-03/reviews/CYCLE03_RESOURCE_REVIEW_001.md",
+        "scripts/check-finite-lineage-resource-shape.py",
+        "scripts/check-finite-lineage-execution-guard.py",
+        "research/preparation/FINITE_LINEAGE_REVALIDATION_2026-10-18.md"
+      ],
       "decision_ref": null
     },
     {

@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-21",
-  "phase": "Cycle 03 OPEN for preparation at 6/9; RP-007 is PLANNED and no candidate data or research run is authorized",
+  "phase": "Cycle 03 OPEN for preparation at 7/9; RP-007 is PLANNED, candidate inputs are prepared but not frozen, and no research run is authorized",
   "cycle": {
     "number": "03",
     "title": "Finite Lineage Transfer Challenge",
@@ -22,7 +22,8 @@
       "prior-art",
       "protocol",
       "independent-truth",
-      "resources"
+      "resources",
+      "source-input-freeze"
     ]
   },
   "questions": [
@@ -108,12 +109,17 @@
       "id": "RP007",
       "title": "Finite lineage transfer challenge",
       "question": "Do the RP006 whole-field mask classifications transfer to a new finite 55-variant set of four- and five-entity lineages?",
-      "cases": "Preparation only · 8 proposed topologies · 55 proposed state variants",
-      "limit": "No candidate corpus, Test, source/input freeze, research run, or population/general sufficiency claim is authorized.",
+      "cases": "Preparation: 8 topology slots · 55 candidate input variants · exact source/input hashes reviewed",
+      "limit": "Inputs remain PROPOSED_NOT_FROZEN pending owner acceptance. No query answers, Test, producer/verifier run, or research run is authorized.",
       "source": "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md"
     }
   ],
   "changes": [
+    [
+      "2026-12-21",
+      "RP-007 candidate inputs and exact hashes reviewed",
+      "D-0024 authorized answer-free candidate-input preparation. F4 and F5 contain 17 and 38 structurally validated cases. Hashes are reviewed in a proposed freeze package; inputs remain unfrozen and no answer-producing path was run."
+    ],
     [
       "2026-12-21",
       "Proposed D-0024 prepared for owner review",

@@ -13,10 +13,17 @@
   "source_refs": [
     "docs/decisions/DECISION-0023_CYCLE03_PREPARATION_ENTRY.md",
     "docs/decisions/PROPOSED_DECISION_0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
+    "docs/decisions/DECISION-0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
     "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md",
     "research/RP007/PROTOCOL_V1.md",
     "cycles/cycle-03/reviews/CYCLE03_INDEPENDENT_TRUTH_REVIEW_001.md",
     "cycles/cycle-03/reviews/CYCLE03_RESOURCE_REVIEW_001.md",
+    "cycles/cycle-03/reviews/CYCLE03_SOURCE_INPUT_FREEZE_REVIEW_001.md",
+    "research/RP007/SOURCE_INPUT_FREEZE_PROPOSAL_001.json",
+    "research/RP007/candidate-inputs/F4.json",
+    "research/RP007/candidate-inputs/F5.json",
+    "scripts/build-rp007-candidate-inputs.py",
+    "scripts/check-rp007-candidate-inputs.py",
     "research/preparation/CYCLE03_PRIOR_ART_ADDENDUM_2026-12-21.md",
     "research/preparation/FINITE_LINEAGE_AI_SUPPLEMENTAL_REVIEW_2026-12-19.md",
     "research/preparation/FINITE_LINEAGE_SUPPLEMENTAL_REVIEW_REQUEST_2026-10-21.md",
@@ -32,4 +39,4 @@
 }
 ---
 
-RP-007 is PLANNED for Cycle 03 preparation only. It derives its transfer question from the finite RP-006 whole-field mask classifications while proposing new four- and five-entity constructions. It has no Test, frozen candidate corpus, source/input freeze, execution resource commitment, or research result. The Cycle 03 entry decision D-0023 authorizes protocol and answer-free engineering preparation only. The targeted prior-art addendum records recent adjacent work and preserves narrow, non-novelty-cleared contribution language. Protocol v1 fixes the planned input and evidence contracts while leaving source/input freeze and execution authorization open.
+RP-007 is PLANNED for Cycle 03 preparation only. It derives its transfer question from the finite RP-006 whole-field mask classifications while proposing new four- and five-entity constructions. It has no accepted source/input freeze, Test, execution resource commitment, producer/verifier result, or research result. The Cycle 03 entry decision D-0023 authorizes protocol and answer-free engineering preparation only. The targeted prior-art addendum records recent adjacent work and preserves narrow, non-novelty-cleared contribution language. Protocol v1 fixes the input and evidence contracts. D-0024 authorizes answer-free input preparation. The 55 candidate inputs and exact hashes are prepared and reviewed, but remain proposed and unfrozen. Test registration, producer/verifier execution, and research execution remain unauthorized.

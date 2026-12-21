@@ -59,9 +59,12 @@
       "key": "independent-truth",
       "description": "Review producer/verifier separation, parsing paths, answer inventory, and independent replay",
       "weight": 1,
-      "resolved": false,
-      "resolution": null,
-      "evidence_refs": [],
+      "resolved": true,
+      "resolution": "completed",
+      "evidence_refs": [
+        "cycles/cycle-03/reviews/CYCLE03_INDEPENDENT_TRUTH_REVIEW_001.md",
+        "research/preparation/FINITE_LINEAGE_AI_SUPPLEMENTAL_REVIEW_2026-12-19.md"
+      ],
       "decision_ref": null
     },
     {

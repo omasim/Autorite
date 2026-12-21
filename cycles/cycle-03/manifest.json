@@ -85,9 +85,16 @@
       "key": "source-input-freeze",
       "description": "Prepare and review exact source and candidate-input hashes before any future execution decision",
       "weight": 1,
-      "resolved": false,
-      "resolution": null,
-      "evidence_refs": [],
+      "resolved": true,
+      "resolution": "completed",
+      "evidence_refs": [
+        "cycles/cycle-03/reviews/CYCLE03_SOURCE_INPUT_FREEZE_REVIEW_001.md",
+        "research/RP007/SOURCE_INPUT_FREEZE_PROPOSAL_001.json",
+        "research/RP007/candidate-inputs/F4.json",
+        "research/RP007/candidate-inputs/F5.json",
+        "scripts/build-rp007-candidate-inputs.py",
+        "scripts/check-rp007-candidate-inputs.py"
+      ],
       "decision_ref": null
     },
     {

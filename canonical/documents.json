@@ -14,6 +14,20 @@
     "recommended": true
   },
   {
+    "key": "cycle03-resource-review-001",
+    "path": "cycles/cycle-03/reviews/CYCLE03_RESOURCE_REVIEW_001.md",
+    "title": "Cycle 03 resource and supervision review 001",
+    "category": "Research packages",
+    "summary": "Accepts fixed preparation ceilings for the finite inventory after answer-free boundary and supervision checks, while keeping host, metadata, suspension, and future preflight limits explicit. No execution resource is allocated.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Resource review",
+    "recommended": true
+  },
+  {
     "key": "cycle03-independent-truth-review-001",
     "path": "cycles/cycle-03/reviews/CYCLE03_INDEPENDENT_TRUTH_REVIEW_001.md",
     "title": "Cycle 03 independent truth-path review 001",

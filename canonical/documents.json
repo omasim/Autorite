@@ -14,6 +14,20 @@
     "recommended": true
   },
   {
+    "key": "rp007-protocol-v1",
+    "path": "research/RP007/PROTOCOL_V1.md",
+    "title": "RP-007 protocol v1 — input and evidence contract",
+    "category": "Research packages",
+    "summary": "Fixes the proposed RP-007 input, truth, projection, comparison, certificate, failure, and verification receipt formats for later review. Does not authorize inputs or a run.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "RP-007 protocol v1",
+    "recommended": true
+  },
+  {
     "key": "cycle03-prior-art-addendum-2026-12-21",
     "path": "research/preparation/CYCLE03_PRIOR_ART_ADDENDUM_2026-12-21.md",
     "title": "Cycle 03 targeted prior-art addendum — 2026-12-21",

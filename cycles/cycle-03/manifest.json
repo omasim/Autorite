@@ -47,9 +47,12 @@
       "key": "protocol",
       "description": "Finalize the input, truth, projection, conflict, certificate, and failure-record contracts",
       "weight": 1,
-      "resolved": false,
-      "resolution": null,
-      "evidence_refs": [],
+      "resolved": true,
+      "resolution": "completed",
+      "evidence_refs": [
+        "research/RP007/PROTOCOL_V1.md",
+        "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md"
+      ],
       "decision_ref": null
     },
     {

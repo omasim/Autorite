@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-21",
-  "phase": "Cycle 03 OPEN for preparation at 3/9; RP-007 is PLANNED and no candidate data or research run is authorized",
+  "phase": "Cycle 03 OPEN for preparation at 4/9; RP-007 is PLANNED and no candidate data or research run is authorized",
   "cycle": {
     "number": "03",
     "title": "Finite Lineage Transfer Challenge",
@@ -19,7 +19,8 @@
     "resolved_keys": [
       "entry-scope",
       "construction",
-      "prior-art"
+      "prior-art",
+      "protocol"
     ]
   },
   "questions": [
@@ -111,6 +112,11 @@
     }
   ],
   "changes": [
+    [
+      "2026-12-21",
+      "RP-007 protocol v1 recorded",
+      "Protocol v1 fixes input validation, query and mask ordering, truth and projection rows, pair and conflict records, certificates, hashes, failure handling, and independent verification requirements. No candidate inputs or answers were created."
+    ],
     [
       "2026-12-21",
       "Cycle 03 prior-art addendum recorded",

@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-21",
-  "phase": "Cycle 03 OPEN for preparation at 7/9; RP-007 is PLANNED, candidate inputs are prepared but not frozen, and no research run is authorized",
+  "phase": "Cycle 03 OPEN for preparation at 7/9; RP-007 is PLANNED, candidate-input preparation hash snapshot accepted under D-0025; execution sources remain unbound, and no research run is authorized",
   "cycle": {
     "number": "03",
     "title": "Finite Lineage Transfer Challenge",

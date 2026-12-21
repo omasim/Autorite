@@ -1,5 +1,19 @@
 [
   {
+    "key": "decision-0025-rp007-preparation-hash-snapshot",
+    "path": "docs/decisions/DECISION-0025_RP007_PREPARATION_HASH_SNAPSHOT.md",
+    "title": "Decision 0025 — accept RP-007 preparation hash snapshot",
+    "category": "Research packages",
+    "summary": "Owner accepts the exact source/input preparation hash inventory for later review. This is not an execution-source freeze and authorizes no query or research run.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Decision D-0025",
+    "recommended": true
+  },
+  {
     "key": "decision-0024-rp007-candidate-input-preparation",
     "path": "docs/decisions/DECISION-0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
     "title": "Decision 0024 — RP-007 candidate-input preparation",
@@ -32,13 +46,13 @@
     "path": "research/RP007/SOURCE_INPUT_FREEZE_PROPOSAL_001.json",
     "title": "RP-007 source/input freeze proposal 001",
     "category": "Research packages",
-    "summary": "Hash-bound proposal for the exact preparation sources and two candidate-input files. Status remains PROPOSED_NOT_FROZEN pending owner acceptance.",
+    "summary": "The exact preparation hash inventory was accepted under D-0025. Execution-source freeze remains incomplete because producer and verifier implementation sources are not yet included.",
     "primary_site": "net",
     "sites": [
       "org",
       "net"
     ],
-    "label": "Freeze proposal · pending",
+    "label": "Preparation snapshot accepted · execution sources outstanding",
     "recommended": true
   },
   {

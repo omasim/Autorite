@@ -96,7 +96,7 @@
         "scripts/check-rp007-candidate-inputs.py",
         "docs/decisions/DECISION-0025_RP007_PREPARATION_HASH_SNAPSHOT.md"
       ],
-      "decision_ref": "D-0025"
+      "decision_ref": null
     },
     {
       "key": "test-and-preexecution",

@@ -35,9 +35,12 @@
       "key": "prior-art",
       "description": "Complete any targeted prior-art additions and retain narrow contribution language",
       "weight": 1,
-      "resolved": false,
-      "resolution": null,
-      "evidence_refs": [],
+      "resolved": true,
+      "resolution": "completed",
+      "evidence_refs": [
+        "research/preparation/CYCLE03_PRIOR_ART_ADDENDUM_2026-12-21.md",
+        "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md"
+      ],
       "decision_ref": null
     },
     {

@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-21",
-  "phase": "Cycle 03 OPEN for preparation at 2/9; RP-007 is PLANNED and no candidate data or research run is authorized",
+  "phase": "Cycle 03 OPEN for preparation at 3/9; RP-007 is PLANNED and no candidate data or research run is authorized",
   "cycle": {
     "number": "03",
     "title": "Finite Lineage Transfer Challenge",
@@ -18,7 +18,8 @@
     ],
     "resolved_keys": [
       "entry-scope",
-      "construction"
+      "construction",
+      "prior-art"
     ]
   },
   "questions": [
@@ -110,6 +111,11 @@
     }
   ],
   "changes": [
+    [
+      "2026-12-21",
+      "Cycle 03 prior-art addendum recorded",
+      "A targeted update adds recent adjacent provenance-storage and view-determinacy work. Contribution language remains limited to a finite-corpus lineage-mask benchmark. No novelty clearance is claimed."
+    ],
     [
       "2026-12-21",
       "Cycle 03 construction review completed",

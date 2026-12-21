@@ -1,17 +1,59 @@
 [
   {
-    "key": "proposed-decision-0024-rp007-candidate-input-preparation",
-    "path": "docs/decisions/PROPOSED_DECISION_0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
-    "title": "Proposed Decision 0024 — RP-007 candidate-input preparation",
+    "key": "decision-0024-rp007-candidate-input-preparation",
+    "path": "docs/decisions/DECISION-0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
+    "title": "Decision 0024 — RP-007 candidate-input preparation",
     "category": "Research packages",
-    "summary": "Discussion draft seeking owner approval for answer-free candidate-input authoring and source/input freeze preparation. It is not an authorization. Cycle 03 stays at 6/9 and no research run is approved.",
+    "summary": "Owner-approved, preparation-only authorization to create two synthetic input files and a source/input freeze proposal. No query answers, Test, or research run is authorized.",
     "primary_site": "net",
     "sites": [
       "org",
       "net"
     ],
-    "label": "Proposed decision · approval pending",
+    "label": "Decision D-0024",
     "recommended": true
+  },
+  {
+    "key": "cycle03-source-input-freeze-review-001",
+    "path": "cycles/cycle-03/reviews/CYCLE03_SOURCE_INPUT_FREEZE_REVIEW_001.md",
+    "title": "Cycle 03 source/input freeze-preparation review 001",
+    "category": "Research packages",
+    "summary": "Reviews exact candidate-input and preparation-source hashes for 55 cases. Confirms structural checks only and leaves the exact freeze awaiting separate owner acceptance.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Source/input hash review",
+    "recommended": true
+  },
+  {
+    "key": "rp007-source-input-freeze-proposal-001",
+    "path": "research/RP007/SOURCE_INPUT_FREEZE_PROPOSAL_001.json",
+    "title": "RP-007 source/input freeze proposal 001",
+    "category": "Research packages",
+    "summary": "Hash-bound proposal for the exact preparation sources and two candidate-input files. Status remains PROPOSED_NOT_FROZEN pending owner acceptance.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Freeze proposal · pending",
+    "recommended": true
+  },
+  {
+    "key": "proposed-decision-0024-rp007-candidate-input-preparation",
+    "path": "docs/decisions/PROPOSED_DECISION_0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
+    "title": "Proposed Decision 0024 — superseded by accepted D-0024",
+    "category": "Research packages",
+    "summary": "Historical proposal bytes accepted by hash in D-0024. Retained for provenance.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Superseded proposal",
+    "recommended": false
   },
   {
     "key": "cycle03-preparation-entry-decision",

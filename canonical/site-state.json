@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-21",
-  "phase": "Cycle 03 OPEN for preparation at 4/9; RP-007 is PLANNED and no candidate data or research run is authorized",
+  "phase": "Cycle 03 OPEN for preparation at 5/9; RP-007 is PLANNED and no candidate data or research run is authorized",
   "cycle": {
     "number": "03",
     "title": "Finite Lineage Transfer Challenge",
@@ -20,7 +20,8 @@
       "entry-scope",
       "construction",
       "prior-art",
-      "protocol"
+      "protocol",
+      "independent-truth"
     ]
   },
   "questions": [
@@ -112,6 +113,11 @@
     }
   ],
   "changes": [
+    [
+      "2026-12-21",
+      "Cycle 03 truth-path review completed",
+      "The code review confirms separate producer and verifier event-processing paths and records the remaining RP-007 source-freeze requirements. The answer-bearing stress artifact was not opened."
+    ],
     [
       "2026-12-21",
       "RP-007 protocol v1 recorded",

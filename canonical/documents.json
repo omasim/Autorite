@@ -28,6 +28,34 @@
     "recommended": true
   },
   {
+    "key": "rp007-producer-source-001",
+    "path": "research/RP007/producer.py",
+    "title": "RP-007 producer source 001",
+    "category": "Research packages",
+    "summary": "Preparation source for deterministic RP-007 evidence production. It has not been run on candidate inputs and still needs the durable capped runner.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Producer source · not run",
+    "recommended": true
+  },
+  {
+    "key": "rp007-verifier-source-001",
+    "path": "research/RP007/verifier.py",
+    "title": "RP-007 independent verifier source 001",
+    "category": "Research packages",
+    "summary": "Separate replay source for checking RP-007 evidence streams and certificates. It has not been run on candidate inputs and still needs complete manifest and receipt verification.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Verifier source · not run",
+    "recommended": true
+  },
+  {
     "key": "decision-0024-rp007-candidate-input-preparation",
     "path": "docs/decisions/DECISION-0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
     "title": "Decision 0024 — RP-007 candidate-input preparation",

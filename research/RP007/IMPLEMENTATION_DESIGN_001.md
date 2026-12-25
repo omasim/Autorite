@@ -35,6 +35,10 @@ Before a later freeze proposal is submitted, a reviewer should inspect the compl
 
 Software controls may use separate toy fixtures that are not the F4/F5 candidate inputs. The candidate inputs must not be loaded by producer/verifier code until a later owner decision accepts a complete source freeze and authorizes the next gate. Test registration and the actual pre-execution checkpoint require separate authorization.
 
+## Initial source files
+
+Initial producer and independent replay sources now exist at `research/RP007/producer.py` and `research/RP007/verifier.py`. Only Python syntax was checked. No candidate input was read. These files are not a complete execution package because the durable capped runner, full manifest/hash receipt verifier, control fixture suite, and source review are still outstanding.
+
 ## Required next source inventory
 
 A future execution-source inventory must bind the producer, independent verifier, supervisor/runner, control fixtures, control tests, environment and dependency lock, protocol, candidate inputs, exact invocation, and the source revision. It must also state the expected directories, output caps, memory and time limits, monitoring method, stop conditions, and recovery behavior. A reviewer must inspect this complete inventory before a separate owner decision can consider Test registration or execution.

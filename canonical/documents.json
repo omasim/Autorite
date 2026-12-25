@@ -28,6 +28,20 @@
     "recommended": true
   },
   {
+    "key": "rp007-implementation-review-packet-001",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_REVIEW_PACKET_001.md",
+    "title": "RP-007 implementation review packet 001",
+    "category": "Research packages",
+    "summary": "Hash-bound request to review initial producer and independent verifier sources. It records their omissions and creates no execution-source freeze or run authorization.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Implementation source review packet",
+    "recommended": true
+  },
+  {
     "key": "rp007-producer-source-001",
     "path": "research/RP007/producer.py",
     "title": "RP-007 producer source 001",

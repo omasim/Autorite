@@ -14,6 +14,20 @@
     "recommended": true
   },
   {
+    "key": "rp007-implementation-design-001",
+    "path": "research/RP007/IMPLEMENTATION_DESIGN_001.md",
+    "title": "RP-007 implementation design 001",
+    "category": "Research packages",
+    "summary": "Preparation design for distinct producer/verifier paths, deterministic evidence ordering, bounded outputs and the future source review. Candidate-input execution, Test registration and research runs remain unauthorized.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Implementation design · preparation only",
+    "recommended": true
+  },
+  {
     "key": "decision-0024-rp007-candidate-input-preparation",
     "path": "docs/decisions/DECISION-0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
     "title": "Decision 0024 — RP-007 candidate-input preparation",

@@ -5,57 +5,168 @@ inputs are read only when a caller explicitly invokes the later run wrapper.
 """
 from __future__ import annotations
 
-import importlib.util
 import itertools
 import json
-from pathlib import Path
 from typing import Callable
 
-_PROTOCOL = Path(__file__).with_name("PROTOCOL_V1.md")
-_RP004 = Path(__file__).resolve().parents[1] / "RP004" / "lineage.py"
-_spec = importlib.util.spec_from_file_location("rp007_producer_rp004", _RP004)
-if _spec is None or _spec.loader is None:
-    raise RuntimeError("RP004 producer semantics unavailable")
-_lineage = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(_lineage)
-
 KINDS = ("same_state", "ancestor", "shared_root", "parents", "birth_kind", "alive")
+ARITY = {"same_state": 2, "ancestor": 2, "shared_root": 2, "parents": 1, "birth_kind": 1, "alive": 1}
 FAMILIES = {"FULL": KINDS, "TOPOLOGY_STATE": KINDS[:4]}
 FIELDS = ("state", "parents", "birth_kind")
 MASKS = tuple(f"{n:03b}" for n in range(8))
-EXPECTED = {"F4": (17, 4), "F5": (38, 5)}
+UNIVERSES = {"F4": (17, ("a", "b", "c", "d")), "F5": (38, ("a", "b", "c", "d", "e"))}
+SLOT_COUNTS = {"F4": (5, 2, 5, 5), "F5": (5, 5, 14, 14)}
+TOPOLOGIES = {
+    "F4-01": [("root", (), ("a",)), ("copy", ("a",), ("b",)), ("continue", ("b",), ("c",)), ("root", (), ("d",))],
+    "F4-02": [("root", (), ("a",)), ("continue", ("a",), ("b",)), ("fork", ("b",), ("c", "d"))],
+    "F4-03": [("root", (), ("a",)), ("copy", ("a",), ("b",)), ("root", (), ("c",)), ("merge", ("b", "c"), ("d",))],
+    "F4-04": [("root", (), ("a",)), ("root", (), ("b",)), ("copy", ("b",), ("c",)), ("continue", ("a",), ("d",))],
+    "F5-01": [("root", (), ("a",)), ("continue", ("a",), ("b",)), ("fork", ("b",), ("c", "d")), ("continue", ("c",), ("e",))],
+    "F5-02": [("root", (), ("a",)), ("root", (), ("b",)), ("fork", ("a",), ("c", "d")), ("merge", ("b", "c"), ("e",))],
+    "F5-03": [("root", (), ("a",)), ("copy", ("a",), ("b",)), ("root", (), ("c",)), ("continue", ("c",), ("d",)), ("merge", ("b", "d"), ("e",))],
+    "F5-04": [("root", (), ("a",)), ("root", (), ("b",)), ("continue", ("b",), ("c",)), ("copy", ("c",), ("d",)), ("merge", ("a", "d"), ("e",))],
+}
 
 
 def canonical(value: object) -> str:
     return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False, allow_nan=False)
 
 
+def _unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON field: {key}")
+        result[key] = value
+    return result
+
+
+def load_json_bytes(raw: bytes) -> object:
+    if raw.startswith(b"\xef\xbb\xbf"):
+        raise ValueError("BOM is not allowed")
+    try:
+        return json.loads(raw.decode("utf-8"), object_pairs_hook=_unique_object,
+                          parse_constant=lambda value: (_ for _ in ()).throw(ValueError(value)))
+    except (UnicodeDecodeError, json.JSONDecodeError) as error:
+        raise ValueError("invalid UTF-8 JSON") from error
+
+
 def query_inventory(entities: tuple[str, ...]) -> list[dict]:
     result = []
     for kind in KINDS:
-        arity = _lineage.QUERIES[kind]
+        arity = ARITY[kind]
         for args in itertools.product(entities, repeat=arity):
             result.append({"kind": kind, "args": list(args)})
     return result
 
 
+def _construct(events: object) -> dict:
+    if type(events) is not list or not events:
+        raise ValueError("event list")
+    nodes: dict[str, dict] = {}
+    live: set[str] = set()
+    arities = {"root": (0, 1), "continue": (1, 1), "copy": (1, 1), "fork": (1, 2), "merge": (2, 1)}
+    for event in events:
+        if type(event) is not dict or set(event) != {"kind", "parents", "outputs"}:
+            raise ValueError("event fields")
+        kind, parents, outputs = event["kind"], event["parents"], event["outputs"]
+        if type(kind) is not str or kind not in arities or type(parents) is not list or type(outputs) is not list:
+            raise ValueError("event types")
+        if (len(parents), len(outputs)) != arities[kind]:
+            raise ValueError("event arity")
+        if any(type(parent) is not str for parent in parents) or len(set(parents)) != len(parents):
+            raise ValueError("parent types or duplicates")
+        if any(parent not in live for parent in parents):
+            raise ValueError("parent unavailable")
+        prepared = []
+        for output in outputs:
+            if type(output) is not dict or set(output) != {"id", "state"}:
+                raise ValueError("output fields")
+            ident, state = output["id"], output["state"]
+            if type(ident) is not str or not ident or ident in nodes or any(row[0] == ident for row in prepared):
+                raise ValueError("output ID is not fresh")
+            if type(state) is not str or not state:
+                raise ValueError("state must be a nonempty string")
+            if kind in {"copy", "fork"} and state != nodes[parents[0]]["state"]:
+                raise ValueError("copy/fork changed state")
+            prepared.append((ident, state))
+        for ident, state in prepared:
+            nodes[ident] = {"state": state, "parents": sorted(parents), "kind": kind, "alive": True}
+            live.add(ident)
+        if kind in {"continue", "fork", "merge"}:
+            for parent in parents:
+                nodes[parent]["alive"] = False
+                live.remove(parent)
+        if len(nodes) > 12:
+            raise ValueError("entity ceiling")
+    return nodes
+
+
+def _ancestors(nodes: dict, entity: str) -> set[str]:
+    found: set[str] = set()
+    pending = list(nodes[entity]["parents"])
+    while pending:
+        parent = pending.pop()
+        if parent not in found:
+            found.add(parent)
+            pending.extend(nodes[parent]["parents"])
+    return found
+
+
+def _roots(nodes: dict, entity: str) -> set[str]:
+    return {candidate for candidate in _ancestors(nodes, entity) | {entity}
+            if not nodes[candidate]["parents"]}
+
+
+def _truth(nodes: dict, query: dict) -> object:
+    kind, args = query["kind"], query["args"]
+    first = args[0]
+    if kind == "same_state":
+        return nodes[first]["state"] == nodes[args[1]]["state"]
+    if kind == "ancestor":
+        return first in _ancestors(nodes, args[1])
+    if kind == "shared_root":
+        return bool(_roots(nodes, first) & _roots(nodes, args[1]))
+    if kind == "parents":
+        return list(nodes[first]["parents"])
+    if kind == "birth_kind":
+        return nodes[first]["kind"]
+    if kind == "alive":
+        return nodes[first]["alive"]
+    raise ValueError("unknown query")
+
+
 def validate_domain(document: object, stratum: str) -> tuple[list[dict], tuple[str, ...]]:
-    if stratum not in EXPECTED or type(document) is not dict or set(document) != {"version", "cases"}:
+    if stratum not in UNIVERSES or type(document) is not dict or set(document) != {"version", "cases"}:
         raise ValueError("input document fields or stratum")
+    expected_count, expected_entities = UNIVERSES[stratum]
     cases = document["cases"]
-    if document["version"] != "1.0" or type(cases) is not list or len(cases) != EXPECTED[stratum][0]:
+    if document["version"] != "1.0" or type(cases) is not list or len(cases) != expected_count:
         raise ValueError("input version or case count")
     if any(type(c) is not dict or set(c) != {"id", "events"} or type(c["id"]) is not str or not c["id"]
            for c in cases):
         raise ValueError("case fields")
-    ids = [c["id"] for c in cases]
-    if ids != sorted(ids) or len(set(ids)) != len(ids):
-        raise ValueError("case IDs must be unique and lexically ordered")
-    graphs = [_lineage.construct(c["events"]) for c in cases]
-    entities = tuple(sorted(graphs[0]))
-    if len(entities) != EXPECTED[stratum][1] or any(tuple(sorted(g)) != entities for g in graphs):
-        raise ValueError("stratum entity universe")
-    return cases, entities
+    ids = [case["id"] for case in cases]
+    expected_ids = [f"{stratum}-{slot:02d}-V{index:02d}"
+                    for slot, count in enumerate(SLOT_COUNTS[stratum], 1)
+                    for index in range(1, count + 1)]
+    if ids != expected_ids:
+        raise ValueError("case IDs do not match the reviewed topology and partition order")
+    for case in cases:
+        slot = case["id"].rsplit("-V", 1)[0]
+        template = TOPOLOGIES[slot]
+        events = case["events"]
+        if type(events) is not list or len(events) != len(template):
+            raise ValueError("case does not match reviewed topology slot")
+        for event, (kind, parents, outputs) in zip(events, template):
+            if type(event) is not dict or event["kind"] != kind or event["parents"] != list(parents):
+                raise ValueError("event does not match reviewed topology slot")
+            if [output.get("id") for output in event.get("outputs", []) if type(output) is dict] != list(outputs):
+                raise ValueError("output order does not match reviewed topology slot")
+    graphs = [_construct(case["events"]) for case in cases]
+    if any(tuple(sorted(graph)) != expected_entities for graph in graphs):
+        raise ValueError("exact stratum entity universe")
+    return cases, expected_entities
 
 
 def projection(nodes: dict, entities: tuple[str, ...], mask: str) -> dict:
@@ -84,9 +195,9 @@ def produce_stratum(document: object, stratum: str,
     """
     cases, entities = validate_domain(document, stratum)
     names = [case["id"] for case in cases]
-    graphs = {case["id"]: _lineage.construct(case["events"]) for case in cases}
+    graphs = {case["id"]: _construct(case["events"]) for case in cases}
     queries = query_inventory(entities)
-    truths = {name: [_lineage.truth(graphs[name], query) for query in queries] for name in names}
+    truths = {name: [_truth(graphs[name], query) for query in queries] for name in names}
     packed = {}
     for case_index, name in enumerate(names):
         for index, query in enumerate(queries):

@@ -42,6 +42,34 @@
     "recommended": true
   },
   {
+    "key": "rp007-implementation-review-packet-002",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_REVIEW_PACKET_002.md",
+    "title": "RP-007 implementation review packet 002",
+    "category": "Research packages",
+    "summary": "Follow-up hash-bound review packet for revised producer and verifier sources after packet 001 findings. The new hashes have not received a second independent review.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Implementation follow-up review packet",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-ai-review-001",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_AI_REVIEW_001.md",
+    "title": "RP-007 implementation AI review 001",
+    "category": "Research packages",
+    "summary": "Internal AI source-only review of earlier source hashes. It found fixed universe, ID order, canonical serialization, and code-separation defects. The revised sources remain awaiting re-review.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Internal AI source review",
+    "recommended": true
+  },
+  {
     "key": "rp007-producer-source-001",
     "path": "research/RP007/producer.py",
     "title": "RP-007 producer source 001",

@@ -37,7 +37,7 @@ Software controls may use separate toy fixtures that are not the F4/F5 candidate
 
 ## Initial source files
 
-Initial producer and independent replay sources now exist at `research/RP007/producer.py` and `research/RP007/verifier.py`. Only Python syntax was checked. No candidate input was read. These files are not a complete execution package because the durable capped runner, full manifest/hash receipt verifier, control fixture suite, and source review are still outstanding.
+Initial producer and independent replay sources exist at `research/RP007/producer.py` and `research/RP007/verifier.py`. They now implement separate event paths without importing project-specific modules. The toy-only source parity controls pass and no candidate input was opened. The revised sources have not received a second independent review. They are not a complete execution package because the durable capped runner, full manifest/hash receipt verifier, and failure recovery remain outstanding.
 
 ## Required next source inventory
 

@@ -1,0 +1,831 @@
+{
+  "version": "1.0",
+  "cases": [
+    {
+      "id": "F4-01-V01",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-01-V02",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-01-V03",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-01-V04",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-01-V05",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-02-V01",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "fork",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "A"
+            },
+            {
+              "id": "d",
+              "state": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-02-V02",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "fork",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "B"
+            },
+            {
+              "id": "d",
+              "state": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-03-V01",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "merge",
+          "parents": [
+            "b",
+            "c"
+          ],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-03-V02",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "merge",
+          "parents": [
+            "b",
+            "c"
+          ],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-03-V03",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "merge",
+          "parents": [
+            "b",
+            "c"
+          ],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-03-V04",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "merge",
+          "parents": [
+            "b",
+            "c"
+          ],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-03-V05",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "merge",
+          "parents": [
+            "b",
+            "c"
+          ],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-04-V01",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-04-V02",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-04-V03",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-04-V04",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F4-04-V05",
+      "events": [
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "a",
+              "state": "A"
+            }
+          ]
+        },
+        {
+          "kind": "root",
+          "parents": [],
+          "outputs": [
+            {
+              "id": "b",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "copy",
+          "parents": [
+            "b"
+          ],
+          "outputs": [
+            {
+              "id": "c",
+              "state": "B"
+            }
+          ]
+        },
+        {
+          "kind": "continue",
+          "parents": [
+            "a"
+          ],
+          "outputs": [
+            {
+              "id": "d",
+              "state": "C"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

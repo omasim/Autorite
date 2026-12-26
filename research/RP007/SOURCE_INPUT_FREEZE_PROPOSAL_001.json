@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "record_type": "proposed_source_input_freeze",
+  "status": "PROPOSED_NOT_FROZEN",
+  "created_at": "2026-12-21",
+  "authorization_ref": "D-0024",
+  "freeze_acceptance_required": true,
+  "inputs": [
+    {
+      "path": "research/RP007/candidate-inputs/F4.json",
+      "bytes": 14671,
+      "sha256": "37ce4c35a563dbbe909b2639d77ea04c4f7ad9a5e98a617ce2019542bc52d291",
+      "stratum": "F4",
+      "cases": 17
+    },
+    {
+      "path": "research/RP007/candidate-inputs/F5.json",
+      "bytes": 40593,
+      "sha256": "13bfdaee6d38f30377d4202b99375231821015bea98334ffad6c2e5baa5a8d63",
+      "stratum": "F5",
+      "cases": 38
+    }
+  ],
+  "sources": [
+    {
+      "path": "docs/decisions/DECISION-0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
+      "bytes": 2868,
+      "sha256": "a4d533675c8c3fa740a01516c78a9b8247168a6e3209a473b89a9bae7cc1854a"
+    },
+    {
+      "path": "research/RP007/PROTOCOL_V1.md",
+      "bytes": 8689,
+      "sha256": "3ee7d4dcbe4bbcd5af577a9ee4258f8031980c5045c50f6ed24978e17a97d34f"
+    },
+    {
+      "path": "research/RP004/RP004_OPERATIONAL_PROTOCOL.md",
+      "bytes": 11124,
+      "sha256": "d4280ecb66a3ae7bea0dc2ef3d2b8943dca040419bea4fb57e3a552edfdaeb00"
+    },
+    {
+      "path": "research/RP006/RP006_OPERATIONAL_PROTOCOL.md",
+      "bytes": 10097,
+      "sha256": "dd0a92915be54826a8f3b8b3266c265f7566baf4de1ac87d62642b6e9234b932"
+    },
+    {
+      "path": "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md",
+      "bytes": 76679,
+      "sha256": "973ed516dc3e495002fea4ff320d2d8b084d2271112217c42aa8226e3fb66db7"
+    },
+    {
+      "path": "research/preparation/FINITE_LINEAGE_RP004_STRUCTURE_EXPORT_V2.json",
+      "bytes": 1099,
+      "sha256": "b448013d9f849f51af1bf026c9bf7b666bd5110a32aa28315c84c1e2819ff1ea"
+    },
+    {
+      "path": "cycles/cycle-03/reviews/CYCLE03_CONSTRUCTION_REVIEW_001.md",
+      "bytes": 3053,
+      "sha256": "1f3230609c25294eb063352f33bee936bf5fdc12a71a490853c39a059d400c96"
+    },
+    {
+      "path": "scripts/check-finite-lineage-design.py",
+      "bytes": 11125,
+      "sha256": "b7ec95ff19b93fa17af9f2836f5670a32f7fd609517f15399767e3ec338f0491"
+    },
+    {
+      "path": "scripts/build-rp007-candidate-inputs.py",
+      "bytes": 4652,
+      "sha256": "828891eadbd7f6732b41eb6b7e81056e6641dc7a59f3c4b2891f640238f40ee9"
+    },
+    {
+      "path": "scripts/check-rp007-candidate-inputs.py",
+      "bytes": 8817,
+      "sha256": "3c2c6ca837dc81790df4577e89d13ae2dc159befe49315aeae110fb77bd1e341"
+    }
+  ],
+  "inventory": {
+    "topology_slots": 8,
+    "state_variants": 55,
+    "partition_counts": {
+      "F4-01": 5,
+      "F4-02": 2,
+      "F4-03": 5,
+      "F4-04": 5,
+      "F5-01": 5,
+      "F5-02": 5,
+      "F5-03": 14,
+      "F5-04": 14
+    }
+  },
+  "preparation_checks": {
+    "structural_validator": "scripts/check-rp007-candidate-inputs.py",
+    "status": "PASS",
+    "candidate_answers_generated": false,
+    "query_evaluators_invoked": false,
+    "producer_or_verifier_run_on_candidate_inputs": false,
+    "test_registered": false,
+    "research_run_authorized": false
+  },
+  "boundary": "This proposal binds exact preparation source and input bytes for review. It does not freeze them. RP-007 producer/verifier implementation sources do not yet exist in the reviewed set and must be hash-bound before a later source freeze. A separate owner decision must accept the exact freeze and authorize any later gate.",
+  "hash_review_status": "PASS",
+  "hash_review_ref": "cycles/cycle-03/reviews/CYCLE03_SOURCE_INPUT_FREEZE_REVIEW_001.md"
+}

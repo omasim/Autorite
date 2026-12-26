@@ -1,31 +1,29 @@
 {
-  "updated_at": "2026-10-16",
-  "phase": "Cycle 02 PUBLISHED: all nine obligations accepted; RP006 remains within its finite scope and Cycle 03 is not open",
+  "updated_at": "2026-12-25",
+  "phase": "Cycle 03 OPEN for preparation at 7/9; RP-007 is PLANNED, candidate-input preparation hash snapshot accepted under D-0025; execution sources remain unbound, and no research run is authorized",
   "cycle": {
-    "number": "02",
-    "title": "Query-relative Lineage Sufficiency",
-    "status": "PUBLISHED",
+    "number": "03",
+    "title": "Finite Lineage Transfer Challenge",
+    "status": "OPEN",
     "obligations": [
-      "RP006 package disposition",
-      "Actual pre-execution methods, graph and source checkpoint",
-      "Final forward/backward research graph validation",
-      "Synthesis Review",
-      "Foundation Review",
-      "What Changed",
-      "What Remains Open",
-      "Transition Record / Cycle 03 decision",
-      "Close bundle and knowledge snapshot"
+      "Approve the finite question, inquiry uses, claim limits, and cycle scope",
+      "Independently reproduce the 55 state partitions and workload arithmetic, then settle motif, overlap, and exclusion rules",
+      "Complete any targeted prior-art additions and retain narrow contribution language",
+      "Finalize the input, truth, projection, conflict, certificate, and failure-record contracts",
+      "Review producer/verifier separation, parsing paths, answer inventory, and independent replay",
+      "Accept resource bounds, output caps, supervision, and documented environmental limits",
+      "Prepare and review exact source and candidate-input hashes before any future execution decision",
+      "Register a Test and complete the actual pre-execution checkpoint under separate authorization",
+      "Independently review any later authorized result, publish limitations, and complete the Cycle close record"
     ],
     "resolved_keys": [
-      "rp006",
-      "checkpoint-a",
-      "graph-review",
-      "synthesis",
-      "foundation",
-      "what-changed",
-      "what-open",
-      "transition",
-      "close-bundle"
+      "entry-scope",
+      "construction",
+      "prior-art",
+      "protocol",
+      "independent-truth",
+      "resources",
+      "source-input-freeze"
     ]
   },
   "questions": [
@@ -106,9 +104,122 @@
       "cases": "Six known RP004 constructions; eight uniform whole-field masks; two exact inquiry families",
       "limit": "Closed for the six known cases and declared mask class only; no unseen-domain or bit-optimal conclusion.",
       "source": "research/RP006/RP006_OPERATIONAL_PROTOCOL.md"
+    },
+    {
+      "id": "RP007",
+      "title": "Finite lineage transfer challenge",
+      "question": "Do the RP006 whole-field mask classifications transfer to a new finite 55-variant set of four- and five-entity lineages?",
+      "cases": "Preparation: 8 topology slots · 55 candidate input variants · exact source/input hashes reviewed",
+      "limit": "D-0025 accepts the preparation hash snapshot only. Current producer/verifier summary fields passed hash-bound internal AI source review and toy end-to-end checks. Aggregate runner, manifest/receipt validation, interruption handling, and resource supervision are outstanding. No Test or run is authorized.",
+      "source": "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md"
     }
   ],
   "changes": [
+    [
+      "2026-12-25",
+      "RP-007 summary source review completed",
+      "A hash-bound internal AI source-only review found no defect in the corrected summary fields. The package is still incomplete for source freeze because aggregation, durable writing, manifest/receipt verification, interruption controls and resource supervision are outstanding. No candidate inputs were opened or executed."
+    ],
+    [
+      "2026-12-25",
+      "RP-007 producer/verifier summary parity corrected",
+      "A toy-only end-to-end test found mismatched full-summary fields. The producer, verifier, and protocol now agree on the conflict-row total and first-ordinal field. Five toy-only tests pass. New source hashes await review. No candidate inputs were opened or executed."
+    ],
+    [
+      "2026-12-25",
+      "RP-007 summary contract corrected and re-review packet prepared",
+      "An internal AI source-only review identified missing per-mask pair-outcome counts. Both source paths and the protocol were updated, and toy-only controls passed. New hashes await follow-up review. No candidate inputs were opened or executed."
+    ],
+    [
+      "2026-12-21",
+      "RP-007 candidate inputs and exact hashes reviewed",
+      "D-0024 authorized answer-free candidate-input preparation. F4 and F5 contain 17 and 38 structurally validated cases. Hashes are reviewed in a proposed freeze package; inputs remain unfrozen and no answer-producing path was run."
+    ],
+    [
+      "2026-12-21",
+      "Proposed D-0024 prepared for owner review",
+      "Drafts a separate, bounded authorization path for answer-free candidate-input preparation. It is pending owner approval, authorizes no inputs or run, and leaves Cycle 03 at 6/9."
+    ],
+    [
+      "2026-12-21",
+      "Cycle 03 resource and supervision review completed",
+      "Answer-free serializer and execution-guard controls passed. Resource ceilings are accepted as preparation limits, with host and filesystem limitations and the future exact preflight preserved. No resources were allocated for research execution."
+    ],
+    [
+      "2026-12-21",
+      "Cycle 03 truth-path review completed",
+      "The code review confirms separate producer and verifier event-processing paths and records the remaining RP-007 source-freeze requirements. The answer-bearing stress artifact was not opened."
+    ],
+    [
+      "2026-12-21",
+      "RP-007 protocol v1 recorded",
+      "Protocol v1 fixes input validation, query and mask ordering, truth and projection rows, pair and conflict records, certificates, hashes, failure handling, and independent verification requirements. No candidate inputs or answers were created."
+    ],
+    [
+      "2026-12-21",
+      "Cycle 03 prior-art addendum recorded",
+      "A targeted update adds recent adjacent provenance-storage and view-determinacy work. Contribution language remains limited to a finite-corpus lineage-mask benchmark. No novelty clearance is claimed."
+    ],
+    [
+      "2026-12-21",
+      "Cycle 03 construction review completed",
+      "The answer-free recheck reproduced 17 F4 and 38 F5 state partitions, 4,440 FULL truth rows, 440 projections, 6,712 within-stratum pair/mask records, and 32 certificates. The preparation review records D/L/R/O overlap definitions, motif reporting, and outcome-independent exclusions. It created no candidate inputs or answers."
+    ],
+    [
+      "2026-12-21",
+      "Cycle 03 entry scope resolved",
+      "The D-0023 entry decision approves the finite transfer question, inquiry uses, claim limits, and preparation scope. Cycle 03 is 1/9. Construction arithmetic, motif and overlap rules, prior art, protocol, independent truth, resource review, and later execution gates remain open."
+    ],
+    [
+      "2026-12-20",
+      "Cycle 03 opened for preparation at 0/9",
+      "D-0023 opens Cycle 03 for preparation and registers RP-007 as PLANNED. The project owner waives the additional external-human reviewer identity/provenance requirement for this preparation entry and accepts the recorded Codex AI assessment as supplemental technical review. The anonymous original reviewer remains unverified. No candidate data, Test registration, source/input freeze, execution resource commitment, or research run is authorized."
+    ],
+    [
+      "2026-12-20",
+      "Cycle 03 supplemental engineering assessment published",
+      "A hash-bound internal AI technical assessment accepts the recorded 55-case synthetic evidence for the finite tested inventory and the separate placeholder test of the defensive writer cap. Human reviewer provenance and the separate Cycle 03 entry decision remain open. Cycle 03 remains unopened and no candidate data, Test registration or research run is authorized."
+    ],
+    [
+      "2026-10-21",
+      "Cycle 03 entry gates audited; supplemental review remains pending",
+      "A current gate-by-gate audit records the post-review 55-case producer-verifier-writer pipeline passing under Linux cgroups v2 with a 512 MiB ceiling and swap disabled, and distinguishes the 1,077,936-row defensive writer cap from the conservative 547,086-row semantic upper bound. No supplemental reviewer disposition or confidential provenance attestation is recorded. Cycle 03 remains unopened; no Test, source/input freeze, resource commitment, candidate data or answers, or research run is authorized."
+    ],
+    [
+      "2026-10-18",
+      "Linux cgroups v2 hard memory boundary validated for synthetic workload",
+      "GitHub Actions ran the 55-case producer-verifier-writer pipeline on Python 3.12.13 inside a 512 MiB cgroups v2 container with zero swap allowance. The run verified memory.max and memory.swap.max, recorded cgroup memory.peak at 62,435,328 bytes, and observed zero OOM events or kills. It produced 22,143 semantic conflict rows; maximum row-count/file-cap controls remain separately tested with answer-free placeholders. No candidate corpus or answers were read or generated."
+    ],
+    [
+      "2026-10-18",
+      "External design review received; synthetic engineering revisions revalidated",
+      "An anonymous industry systems engineer reviewed the exact hash-bound draft and declared no conflicts; identity and institution remain unverified. The 55-case synthetic F4/F5 producer-verifier-writer pipeline passed on macOS and under Linux cgroups v2. GitHub Actions enforced memory.max=512 MiB and memory.swap.max=0; cgroup memory.peak was 62.4 MB with no OOM events or kills. The semantic run emitted 22,143 conflict rows; the 1,077,936-row cap was separately checked with answer-free placeholders. Candidate inputs and outcomes were not read or generated. Supplemental review of updated source hashes, acceptance of the cap-test separation, and reviewer-provenance resolution remain before a separate entry decision; Cycle 03 is unopened."
+    ],
+    [
+      "2026-10-17",
+      "Control-blind review packet published for independent access",
+      "The hash-bound packet and corrected 23-file review bundle are now linked publicly on both English Sites. The downloadable bundle omits the full RP004/RP006 protocols that disclose legacy control outcomes and includes the hash-verified construction-semantics excerpt. No candidate corpus or answers are included; Cycle 03 remains unopened."
+    ],
+    [
+      "2026-10-16",
+      "Control-blind entry-review bundle corrected",
+      "The entry-review bundle now contains the hash-verified RP004 question and construction/merge semantics excerpt only. Full RP004/RP006 operational protocols containing disclosed control outcomes are excluded from the designated review basis. The packet explicitly defines this boundary. No candidate input or answer was generated; Cycle 03 remains unopened."
+    ],
+    [
+      "2026-10-16",
+      "Exact-scope lineage benchmark search recorded",
+      "A targeted search for lineage field projections, query-preserving masks and finite lineage sufficiency surfaced CellTreeQM’s 2025 arXiv Lineage Reconstruction Benchmark. It reconstructs biological cell-lineage tree topology from phenotypic data, including synthetic and lineage-resolved single-cell data, so it is adjacent benchmark work but has a different target from testing query-answer preservation under fixed event-log projections. This bounded public-index search does not establish absence of an exact match or novelty. The external reviewer should assess whether the precedent changes the entry decision or warrants broader citation-chain work. No candidate inputs or answers were generated; Cycle 03 remains unopened."
+    ],
+    [
+      "2026-10-16",
+      "Preparation controls revalidated on supported runtime",
+      "The full answer-free preparation control set was rerun sequentially with Python 3.12.13: 24 RP006 unit tests, finite-design arithmetic/overlap, toy bounded producer/verifier/writer, writer and supervisor failure integrations, execution-guard controls, placeholder memory shapes, maximum-row streaming, and resource caps all passed. The row stream covered 1,077,936 placeholders (451,622,010 bytes) at 20,463,616 bytes worker RSS; the 55-case non-witness placeholder shape measured 30,244,864 bytes. These run-specific RSS values vary and are not worst-case guarantees. No proposed F4/F5 inputs or outcomes were produced. The full semantic workload, full process-tree peak, host suspension and real disk/metadata failures remain unverified. The external reviewer is still unselected; Cycle 03 remains unopened."
+    ],
+    [
+      "2026-10-16",
+      "Bounded preparation integration advanced",
+      "The opt-in producer and independent verifier now stream conflict witnesses into a capped writer, enforce F4/F5 stratum counts, and reject a tampered toy bundle. A two-case toy integration passed with 12 conflict rows and about 15 MB worker peak RSS. Placeholder-only checks streamed 1,077,936 rows (451,622,010 bytes) at 14,467,072 bytes worker RSS and measured 26,116,096 bytes for the 55-case non-witness schema shape; they did not execute F4/F5 inputs or compute candidate answers. The complete 55-case semantic workload, full process-tree peak, host suspension, and real disk/metadata failure behavior remain unverified. The external reviewer has not yet been selected; no hash-bound external review or entry decision exists. Cycle 03 remains unopened; no freeze, Test, resource commitment, or research run is authorized."
+    ],
     [
       "2026-10-16",
       "Failure-recovery controls independently rechecked",
@@ -381,6 +492,6 @@
     ]
   ],
   "pilot_report": "/sources/rp002a-pilot-001/",
-  "next_step": "Have the entry reviewer accept the reproduced structural-overlap criteria, motif reuse, finite state-label bound and alignment; review final-writer/supervisor integration and failure behavior; decide whether identifiable external review is required; then make a separate Cycle 03 entry decision. No freeze, Test, or research run is authorized.",
-  "active_cycle_ref": "cycles/cycle-02/manifest.json"
+  "next_step": "Complete Cycle 03 preparation obligations without authoring or freezing candidate inputs. Before any research run, separately review and register a Test, bind exact source/input hashes, commit resource limits, complete the actual pre-execution checkpoint, and record an explicit run decision.",
+  "active_cycle_ref": "cycles/cycle-03/manifest.json"
 }

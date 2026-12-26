@@ -1,44 +1,46 @@
 {
-  "published_at": "2026-10-16",
+  "published_at": "2026-12-25",
   "language": "en",
   "sites": {
     "org": {
       "project_id": "appgprj_6ac624791b8c819180b917fdc3a28cff",
-      "version_id": "appgprj_6ac624791b8c819180b917fdc3a28cff~appgver_88b54336edc48191b1cc286b707c7c7f",
-      "version_number": 87,
-      "deployment_id": "appgdep_6ad1f7b4792881918009732ff3a087f9",
+      "version_id": "appgprj_6ac624791b8c819180b917fdc3a28cff~appgver_7ffb8353b4a081919d1d70a402644007",
+      "version_number": 117,
+      "deployment_id": "appgdep_6b2f02c258108191b55a2644259ba679",
       "url": "https://autorite.org",
       "sites_url": "https://autorite-knowledge.omerasim.chatgpt.site",
       "access_mode": "public",
-      "commit_sha": "0a885a17553e6b360fbbed581df713b61ff8ffc5",
-      "archive_content_sha256": "85af97b36ada44dd92ccab583f6e034792a729d9a0a6ca45bdb87fb6618fc436",
+      "commit_sha": "45a2c9da75c647ed77572908730615eeb8354c5a",
+      "archive_content_sha256": "62776dca724115f792761ce1b9873948d3d0ac2a40d1f8b731bff68512ac9094",
       "custom_domain": "autorite.org",
       "custom_domain_id": "appgdom_6ac6269cddd481918a015e760f855fb8",
       "domain_status": "active",
       "ssl_status": "active",
       "www_hostname": "www.autorite.org",
       "www_custom_domain_id": "appgdom_6ac62711b7b48191a225d21f7e300d3b",
-      "www_status": "active"
+      "www_status": "active",
+      "status": "succeeded"
     },
     "net": {
       "project_id": "appgprj_6ac624809e388191b2b9b5ce4d7ee8b6",
-      "version_id": "appgprj_6ac624809e388191b2b9b5ce4d7ee8b6~appgver_0a340345789481919abae9537a2181c7",
-      "version_number": 86,
-      "deployment_id": "appgdep_6ad1f7df97d4819192bc8d47374d4a35",
+      "version_id": "appgprj_6ac624809e388191b2b9b5ce4d7ee8b6~appgver_2267b1916b2081919586182db415da74",
+      "version_number": 115,
+      "deployment_id": "appgdep_6b2f02f02f288191bd054c15285c316b",
       "url": "https://autorite.net",
       "sites_url": "https://autorite-laboratory.omerasim.chatgpt.site",
       "access_mode": "public",
-      "commit_sha": "cadc1894d5cc13df5a1c7e17f49bc8e8eb905954",
-      "archive_content_sha256": "7bcfd5602d9cc12b83d5a27e5496c79270635cbdee842e70ff00f5a6f3bbf118",
+      "commit_sha": "f2c4ebc7c36d5d785c6ad904f79374a62363b771",
+      "archive_content_sha256": "69631c3926a0af3d86c468c0da73b341b8e636b2f67874712838f8f9cb7a6ab1",
       "custom_domain": "autorite.net",
       "custom_domain_id": "appgdom_6ac626a42f308191afc3eb5d3ee2b9a3",
       "domain_status": "active",
       "ssl_status": "active",
       "www_hostname": "www.autorite.net",
       "www_custom_domain_id": "appgdom_6ac6271a3c7c81918ef18f4f4591d960",
-      "www_status": "active"
+      "www_status": "active",
+      "status": "succeeded"
     }
   },
   "canonical_repository": "https://github.com/omasim/Autorite",
-  "canonical_source_commit": "58a403a01a546bac8e1b309ab086f5cf84a134c9"
+  "canonical_source_commit": "9372dabbaa6b9c965d8d572d5ebc9c9aadce2fcc"
 }

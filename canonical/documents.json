@@ -1,5 +1,369 @@
 [
   {
+    "key": "rp007-implementation-ai-review-004",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_AI_REVIEW_004.md",
+    "title": "RP-007 implementation AI review 004",
+    "category": "Research packages",
+    "summary": "Hash-bound internal AI source review found no defect in the corrected producer/verifier summary fields. Aggregate runner, manifest, durable writer, receipt, interruption, resource and full-control gaps remain.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Internal AI source review · execution gaps remain",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-review-packet-004",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_REVIEW_PACKET_004.md",
+    "title": "RP-007 implementation review packet 004",
+    "category": "Research packages",
+    "summary": "Current hash-bound source-only review packet. The corrected summary fields passed source inspection; the overall execution package remains incomplete.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Current implementation re-review packet",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-ai-review-003",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_AI_REVIEW_003.md",
+    "title": "RP-007 implementation AI review 003",
+    "category": "Research packages",
+    "summary": "Internal AI source inspection found the pair-outcome counters consistent, with verifier end-to-end summary coverage still missing at that revision. A subsequent toy test found and corrected summary-format divergence.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Internal AI source review",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-review-packet-003",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_REVIEW_PACKET_003.md",
+    "title": "RP-007 implementation review packet 003",
+    "category": "Research packages",
+    "summary": "Historical hash-bound source packet. Subsequent toy end-to-end verification exposed a summary-format mismatch, corrected in packet 004.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Current implementation re-review packet",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-ai-review-002",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_AI_REVIEW_002.md",
+    "title": "RP-007 implementation AI review 002",
+    "category": "Research packages",
+    "summary": "Internal AI source-only review found missing pair-outcome counts plus runner and manifest/receipt gaps. Counts were added, then a toy end-to-end check exposed summary-format divergence, corrected in packet 004.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Internal AI source review",
+    "recommended": true
+  },
+  {
+    "key": "decision-0025-rp007-preparation-hash-snapshot",
+    "path": "docs/decisions/DECISION-0025_RP007_PREPARATION_HASH_SNAPSHOT.md",
+    "title": "Decision 0025 — accept RP-007 preparation hash snapshot",
+    "category": "Research packages",
+    "summary": "Owner accepts the exact source/input preparation hash inventory for later review. This is not an execution-source freeze and authorizes no query or research run.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Decision D-0025",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-design-001",
+    "path": "research/RP007/IMPLEMENTATION_DESIGN_001.md",
+    "title": "RP-007 implementation design 001",
+    "category": "Research packages",
+    "summary": "Preparation design for distinct producer/verifier paths, deterministic evidence ordering, bounded outputs and the future source review. Candidate-input execution, Test registration and research runs remain unauthorized.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Implementation design · preparation only",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-review-packet-001",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_REVIEW_PACKET_001.md",
+    "title": "RP-007 implementation review packet 001",
+    "category": "Research packages",
+    "summary": "Hash-bound request to review initial producer and independent verifier sources. It records their omissions and creates no execution-source freeze or run authorization.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Implementation source review packet",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-review-packet-002",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_REVIEW_PACKET_002.md",
+    "title": "RP-007 implementation review packet 002",
+    "category": "Research packages",
+    "summary": "Historical hash-bound review packet whose source-only follow-up found missing summary outcome counts. Those fields were corrected in packet 003 sources.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Implementation follow-up review packet",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-ai-review-001",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_AI_REVIEW_001.md",
+    "title": "RP-007 implementation AI review 001",
+    "category": "Research packages",
+    "summary": "Internal AI source-only review of earlier source hashes. It found fixed universe, ID order, canonical serialization, and code-separation defects. The revised sources remain awaiting re-review.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Internal AI source review",
+    "recommended": true
+  },
+  {
+    "key": "rp007-producer-source-001",
+    "path": "research/RP007/producer.py",
+    "title": "RP-007 producer source 001",
+    "category": "Research packages",
+    "summary": "Prepared deterministic RP-007 evidence source. Current summary fields were source-reviewed and toy tested. It has not been run on candidate inputs and still needs the durable capped runner.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Producer source · not run",
+    "recommended": true
+  },
+  {
+    "key": "rp007-verifier-source-001",
+    "path": "research/RP007/verifier.py",
+    "title": "RP-007 independent verifier source 001",
+    "category": "Research packages",
+    "summary": "Prepared independent replay and exact evidence verifier. Current summary fields were source-reviewed and toy end-to-end tested. Candidate inputs remain unexecuted; complete manifest and receipt checks remain outstanding.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Verifier source · not run",
+    "recommended": true
+  },
+  {
+    "key": "decision-0024-rp007-candidate-input-preparation",
+    "path": "docs/decisions/DECISION-0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
+    "title": "Decision 0024 — RP-007 candidate-input preparation",
+    "category": "Research packages",
+    "summary": "Owner-approved, preparation-only authorization to create two synthetic input files and a source/input freeze proposal. No query answers, Test, or research run is authorized.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Decision D-0024",
+    "recommended": true
+  },
+  {
+    "key": "cycle03-source-input-freeze-review-001",
+    "path": "cycles/cycle-03/reviews/CYCLE03_SOURCE_INPUT_FREEZE_REVIEW_001.md",
+    "title": "Cycle 03 source/input freeze-preparation review 001",
+    "category": "Research packages",
+    "summary": "Reviews exact candidate-input and preparation-source hashes for 55 cases. Confirms structural checks only and leaves the exact freeze awaiting separate owner acceptance.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Source/input hash review",
+    "recommended": true
+  },
+  {
+    "key": "rp007-source-input-freeze-proposal-001",
+    "path": "research/RP007/SOURCE_INPUT_FREEZE_PROPOSAL_001.json",
+    "title": "RP-007 source/input freeze proposal 001",
+    "category": "Research packages",
+    "summary": "The exact preparation hash inventory was accepted under D-0025. Execution-source freeze remains incomplete because producer and verifier implementation sources are not yet included.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Preparation snapshot accepted · execution sources outstanding",
+    "recommended": true
+  },
+  {
+    "key": "proposed-decision-0024-rp007-candidate-input-preparation",
+    "path": "docs/decisions/PROPOSED_DECISION_0024_RP007_CANDIDATE_INPUT_PREPARATION.md",
+    "title": "Proposed Decision 0024 — superseded by accepted D-0024",
+    "category": "Research packages",
+    "summary": "Historical proposal bytes accepted by hash in D-0024. Retained for provenance.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Superseded proposal",
+    "recommended": false
+  },
+  {
+    "key": "cycle03-preparation-entry-decision",
+    "path": "docs/decisions/DECISION-0023_CYCLE03_PREPARATION_ENTRY.md",
+    "title": "Decision 0023 — Open Cycle 03 for preparation",
+    "category": "Research packages",
+    "summary": "Opens Cycle 03 at 0/9 for bounded preparation, registers RP-007 as planned, and records the project owner's narrow reviewer-provenance waiver. No Test or research run is authorized.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Cycle 03 entry decision",
+    "recommended": true
+  },
+  {
+    "key": "cycle03-resource-review-001",
+    "path": "cycles/cycle-03/reviews/CYCLE03_RESOURCE_REVIEW_001.md",
+    "title": "Cycle 03 resource and supervision review 001",
+    "category": "Research packages",
+    "summary": "Accepts fixed preparation ceilings for the finite inventory after answer-free boundary and supervision checks, while keeping host, metadata, suspension, and future preflight limits explicit. No execution resource is allocated.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Resource review",
+    "recommended": true
+  },
+  {
+    "key": "cycle03-independent-truth-review-001",
+    "path": "cycles/cycle-03/reviews/CYCLE03_INDEPENDENT_TRUTH_REVIEW_001.md",
+    "title": "Cycle 03 independent truth-path review 001",
+    "category": "Research packages",
+    "summary": "Reviews code separation, query inventory, independent replay, and remaining source-freeze requirements without opening answer-bearing stress artifacts.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Truth-path review",
+    "recommended": true
+  },
+  {
+    "key": "rp007-protocol-v1",
+    "path": "research/RP007/PROTOCOL_V1.md",
+    "title": "RP-007 protocol v1 — input and evidence contract",
+    "category": "Research packages",
+    "summary": "Fixes the proposed RP-007 input, truth, projection, comparison, certificate, failure, and verification receipt formats for later review. Does not authorize inputs or a run.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "RP-007 protocol v1",
+    "recommended": true
+  },
+  {
+    "key": "cycle03-prior-art-addendum-2026-12-21",
+    "path": "research/preparation/CYCLE03_PRIOR_ART_ADDENDUM_2026-12-21.md",
+    "title": "Cycle 03 targeted prior-art addendum — 2026-12-21",
+    "category": "Research packages",
+    "summary": "Adds recent adjacent provenance-storage and view-determinacy work while keeping Cycle 03 claims narrow and explicitly short of novelty clearance.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Prior-art update",
+    "recommended": true
+  },
+  {
+    "key": "cycle03-entry-readiness-audit-2026-12-19",
+    "path": "research/preparation/CYCLE03_ENTRY_READINESS_AUDIT_2026-12-19.md",
+    "title": "Cycle 03 entry readiness audit — 2026-12-19",
+    "category": "Research packages",
+    "summary": "Current Cycle 03 gate audit incorporating a hash-bound internal AI technical assessment; human reviewer provenance and the separate entry decision remain open.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Entry readiness audit",
+    "recommended": true
+  },
+  {
+    "key": "finite-lineage-ai-supplemental-review-2026-12-19",
+    "path": "research/preparation/FINITE_LINEAGE_AI_SUPPLEMENTAL_REVIEW_2026-12-19.md",
+    "title": "Cycle 03 — supplemental AI technical assessment",
+    "category": "Research packages",
+    "summary": "Internal hash-bound AI assessment of the 55-case synthetic pipeline, row-cap evidence, verifier memory retention, and remaining limits; not a human review or run authorization.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "AI technical assessment",
+    "recommended": true
+  },
+  {
+    "key": "cycle03-entry-readiness-audit-2026-12-01",
+    "path": "research/preparation/CYCLE03_ENTRY_READINESS_AUDIT_2026-12-01.md",
+    "title": "Cycle 03 entry readiness audit — 2026-12-01",
+    "category": "Research packages",
+    "summary": "Historical 2026-12-01 gate audit. Superseded by the 2026-12-19 audit, which records an internal AI technical assessment while preserving the open human-provenance and entry-decision gates.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Entry readiness audit",
+    "recommended": true
+  },
+  {
+    "key": "finite-lineage-supplemental-review-request-2026-10-21",
+    "path": "research/preparation/FINITE_LINEAGE_SUPPLEMENTAL_REVIEW_REQUEST_2026-10-21.md",
+    "title": "Cycle 03 — supplemental engineering review request",
+    "category": "Research packages",
+    "summary": "Hash-bound follow-up for the post-review 55-case Linux cgroups v2 validation and the corrected distinction between its configured writer cap and conservative semantic row bound; Cycle 03 remains unopened.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Supplemental review request",
+    "recommended": true
+  },
+  {
+    "key": "finite-lineage-row-bound-2026-10-21",
+    "path": "research/preparation/FINITE_LINEAGE_ROW_BOUND_2026-10-21.md",
+    "title": "Finite-lineage conflict-row bound clarification",
+    "category": "Research packages",
+    "summary": "A query-level derivation distinguishing the configured 1,077,936-row defensive cap from a conservative 547,086-row semantic upper bound; no candidate outcomes or research authorization.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Row-bound clarification",
+    "recommended": true
+  },
+  {
     "key": "zero-paper",
     "path": "baseline/ZERO_PAPER.md",
     "title": "Zero Paper",
@@ -1682,7 +2046,7 @@
     "path": "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md",
     "title": "Finite lineage challenge — preparation draft",
     "category": "Research packages",
-    "summary": "Preparation-only finite lineage challenge; answer-free controls now cover partial-write recovery and conflicting terminal-receipt prevention. Entry review, final-writer integration and Cycle 03 authorization remain open.",
+    "summary": "Preparation-only finite lineage challenge. A targeted literature check logged a 2025 biological lineage-reconstruction benchmark as adjacent but non-equivalent; no novelty clearance is claimed. Supported-runtime answer-free checks passed under Python 3.12.13. The full semantic workload, external review and separate entry decision remain open; Cycle 03 is unopened.",
     "primary_site": "net",
     "sites": [
       "org",
@@ -1731,6 +2095,76 @@
       "net"
     ],
     "label": "AI control review",
+    "recommended": false
+  },
+  {
+    "key": "finite-lineage-rp004-semantics-excerpt",
+    "path": "research/preparation/FINITE_LINEAGE_RP004_SEMANTICS_EXCERPT_2026-10-16.md",
+    "title": "Finite lineage challenge — RP004 construction semantics excerpt (sanitized)",
+    "category": "Research packages",
+    "summary": "Control-blind review support: question and construction/merge rules only. Excludes legacy fixtures, expected answers, and outcome-bearing protocol sections.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Review support",
+    "recommended": false
+  },
+  {
+    "key": "finite-lineage-cycle03-review-packet",
+    "path": "research/preparation/FINITE_LINEAGE_CYCLE03_REVIEW_PACKET.md",
+    "title": "Cycle 03 entry-review packet — finite lineage challenge",
+    "category": "Research packages",
+    "summary": "Public, hash-bound control-blind design-review packet for the preparation-only finite lineage challenge. It includes a sanitized semantics excerpt and downloadable review bundle; Cycle 03 remains unopened.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Independent review packet",
+    "recommended": true
+  },
+  {
+    "key": "finite-lineage-external-review-001",
+    "path": "research/preparation/FINITE_LINEAGE_EXTERNAL_REVIEW_001_2026-10-18.md",
+    "title": "Finite lineage challenge — external design review 001",
+    "category": "Research packages",
+    "summary": "Anonymous industry systems-engineering review of the exact hash-bound draft and supporting code. Disposition: revise and return; the reviewer’s identity and organization remain unverified.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "External design review",
+    "recommended": true
+  },
+  {
+    "key": "finite-lineage-revalidation-2026-10-18",
+    "path": "research/preparation/FINITE_LINEAGE_REVALIDATION_2026-10-18.md",
+    "title": "Finite lineage challenge — revalidation 2026-10-18",
+    "category": "Research packages",
+    "summary": "Records the 55-case synthetic pipeline on macOS and Linux cgroups v2, including a 512 MiB hard memory ceiling with swap disabled. The maximum semantic row-count workload, supplemental review and reviewer-provenance gates remain open; Cycle 03 is unopened.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Engineering revalidation",
+    "recommended": true
+  },
+  {
+    "key": "finite-lineage-review-response-2026-10-18",
+    "path": "research/preparation/FINITE_LINEAGE_CYCLE03_REVIEW_RESPONSE_2026-10-18.md",
+    "title": "Cycle 03 review response package — 2026-10-18",
+    "category": "Research packages",
+    "summary": "Hash-bound follow-up bundle with the external review, synthetic-only measurements and updated validation code. It records the remaining memory-enforcement and reviewer-provenance gates.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Review response bundle",
     "recommended": false
   }
 ]

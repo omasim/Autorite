@@ -310,12 +310,22 @@ def verify_stratum(doc: object, stratum: str, directory: Path) -> dict:
             yield from batch
 
     conflict_index = {(mask, family): {"count": 0, "first": None} for mask in MASKS for family in FAMILY_KINDS}
+    pair_outcomes = {(mask, family): {"unequal_projection_pairs": 0,
+                    "equal_projection_pairs": 0, "equal_projection_no_conflict_pairs": 0,
+                    "equal_projection_conflict_pairs": 0}
+                    for mask in MASKS for family in FAMILY_KINDS}
     pair_count = 0
     conflict_count = 0
     for pair, _ in _pair_and_conflict_rows():
         pair_count += 1
         for family, result in pair["families"].items():
             slot = conflict_index[pair["mask"], family]
+            outcome = pair_outcomes[pair["mask"], family]
+            if pair["projections_equal"]:
+                outcome["equal_projection_pairs"] += 1
+                outcome["equal_projection_conflict_pairs" if result["conflict_count"] else "equal_projection_no_conflict_pairs"] += 1
+            else:
+                outcome["unequal_projection_pairs"] += 1
             if slot["first"] is None and result["first_conflict_ordinal"] is not None:
                 slot["first"] = result["first_conflict_ordinal"]
             slot["count"] += result["conflict_count"]
@@ -366,7 +376,10 @@ def verify_stratum(doc: object, stratum: str, directory: Path) -> dict:
         "families": {family: {"sufficient_masks": [mask for mask in MASKS if sufficient[mask, family]],
             "minimal_masks": [row["mask"] for row in certificates if row["family"] == family and row["inclusion_minimal"]],
             "conflict_rows": sum(conflict_index[mask, family]["count"] for mask in MASKS),
-            "conflicts_by_mask": {mask: conflict_index[mask, family] for mask in MASKS}}
+            "comparisons_by_mask": {mask: {**pair_outcomes[mask, family],
+                "conflict_rows": conflict_index[mask, family]["count"]} for mask in MASKS},
+            "conflicts_by_mask": {mask: {"count": conflict_index[mask, family]["count"],
+                "first_ordinal": conflict_index[mask, family]["first"]} for mask in MASKS}}
             for family in FAMILY_KINDS}}
     cert_doc = {"stratum": stratum, "certificates": certificates}
     summary_path = directory / "summary.json"

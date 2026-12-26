@@ -210,6 +210,10 @@ def produce_stratum(document: object, stratum: str,
             emit("projections.jsonl", {"ordinal": len(packed) - 1, "mask": mask, "case": name, "projection": value})
 
     family_conflicts = {(mask, family): {"count": 0, "first_ordinal": None} for mask in MASKS for family in FAMILIES}
+    pair_outcomes = {(mask, family): {"unequal_projection_pairs": 0,
+                    "equal_projection_pairs": 0, "equal_projection_no_conflict_pairs": 0,
+                    "equal_projection_conflict_pairs": 0}
+                    for mask in MASKS for family in FAMILIES}
     conflict_ordinal = 0
     pair_ordinal = 0
     for mask in MASKS:
@@ -236,6 +240,12 @@ def produce_stratum(document: object, stratum: str,
                             conflict_ordinal += 1
                             count += 1
                 family_conflicts[mask, family]["count"] += count
+                outcome = pair_outcomes[mask, family]
+                if equal:
+                    outcome["equal_projection_pairs"] += 1
+                    outcome["equal_projection_conflict_pairs" if count else "equal_projection_no_conflict_pairs"] += 1
+                else:
+                    outcome["unequal_projection_pairs"] += 1
                 if family_conflicts[mask, family]["first_ordinal"] is None and first is not None:
                     family_conflicts[mask, family]["first_ordinal"] = first
                 results[family] = {"checked": equal, "checked_queries": checked,
@@ -271,10 +281,14 @@ def produce_stratum(document: object, stratum: str,
     summary = {"stratum": stratum, "cases": len(names), "entities": len(entities),
                "truth_rows": len(names) * len(queries), "projections": len(names) * len(MASKS),
                "pair_mask_comparisons": pair_ordinal, "certificates": len(certificates),
+               "conflict_rows": sum(family_conflicts[mask, family]["count"]
+                                    for mask in MASKS for family in FAMILIES),
                "families": {family: {"sufficient_masks": [mask for mask in MASKS if sufficient[mask, family]],
                    "minimal_masks": [row["mask"] for row in certificates
                                      if row["family"] == family and row["inclusion_minimal"]],
                    "conflict_rows": sum(family_conflicts[mask, family]["count"] for mask in MASKS),
+                   "comparisons_by_mask": {mask: {**pair_outcomes[mask, family],
+                       "conflict_rows": family_conflicts[mask, family]["count"]} for mask in MASKS},
                    "conflicts_by_mask": {mask: family_conflicts[mask, family] for mask in MASKS}}
                    for family in FAMILIES}}
     return {"certificates": certificates, "summary": summary}

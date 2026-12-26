@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-25",
   "phase": "Cycle 03 OPEN for preparation at 7/9; RP-007 is PLANNED, candidate-input preparation hash snapshot accepted under D-0025; execution sources remain unbound, and no research run is authorized",
   "cycle": {
     "number": "03",
@@ -110,11 +110,26 @@
       "title": "Finite lineage transfer challenge",
       "question": "Do the RP006 whole-field mask classifications transfer to a new finite 55-variant set of four- and five-entity lineages?",
       "cases": "Preparation: 8 topology slots · 55 candidate input variants · exact source/input hashes reviewed",
-      "limit": "Inputs remain PROPOSED_NOT_FROZEN pending owner acceptance. No query answers, Test, producer/verifier run, or research run is authorized.",
+      "limit": "D-0025 accepts the preparation hash snapshot only. Current producer/verifier summary fields passed hash-bound internal AI source review and toy end-to-end checks. Aggregate runner, manifest/receipt validation, interruption handling, and resource supervision are outstanding. No Test or run is authorized.",
       "source": "research/preparation/FINITE_LINEAGE_CHALLENGE_DRAFT.md"
     }
   ],
   "changes": [
+    [
+      "2026-12-25",
+      "RP-007 summary source review completed",
+      "A hash-bound internal AI source-only review found no defect in the corrected summary fields. The package is still incomplete for source freeze because aggregation, durable writing, manifest/receipt verification, interruption controls and resource supervision are outstanding. No candidate inputs were opened or executed."
+    ],
+    [
+      "2026-12-25",
+      "RP-007 producer/verifier summary parity corrected",
+      "A toy-only end-to-end test found mismatched full-summary fields. The producer, verifier, and protocol now agree on the conflict-row total and first-ordinal field. Five toy-only tests pass. New source hashes await review. No candidate inputs were opened or executed."
+    ],
+    [
+      "2026-12-25",
+      "RP-007 summary contract corrected and re-review packet prepared",
+      "An internal AI source-only review identified missing per-mask pair-outcome counts. Both source paths and the protocol were updated, and toy-only controls passed. New hashes await follow-up review. No candidate inputs were opened or executed."
+    ],
     [
       "2026-12-21",
       "RP-007 candidate inputs and exact hashes reviewed",

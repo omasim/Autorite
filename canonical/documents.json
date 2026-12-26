@@ -1,5 +1,75 @@
 [
   {
+    "key": "rp007-implementation-ai-review-004",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_AI_REVIEW_004.md",
+    "title": "RP-007 implementation AI review 004",
+    "category": "Research packages",
+    "summary": "Hash-bound internal AI source review found no defect in the corrected producer/verifier summary fields. Aggregate runner, manifest, durable writer, receipt, interruption, resource and full-control gaps remain.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Internal AI source review · execution gaps remain",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-review-packet-004",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_REVIEW_PACKET_004.md",
+    "title": "RP-007 implementation review packet 004",
+    "category": "Research packages",
+    "summary": "Current hash-bound source-only review packet. The corrected summary fields passed source inspection; the overall execution package remains incomplete.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Current implementation re-review packet",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-ai-review-003",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_AI_REVIEW_003.md",
+    "title": "RP-007 implementation AI review 003",
+    "category": "Research packages",
+    "summary": "Internal AI source inspection found the pair-outcome counters consistent, with verifier end-to-end summary coverage still missing at that revision. A subsequent toy test found and corrected summary-format divergence.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Internal AI source review",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-review-packet-003",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_REVIEW_PACKET_003.md",
+    "title": "RP-007 implementation review packet 003",
+    "category": "Research packages",
+    "summary": "Historical hash-bound source packet. Subsequent toy end-to-end verification exposed a summary-format mismatch, corrected in packet 004.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Current implementation re-review packet",
+    "recommended": true
+  },
+  {
+    "key": "rp007-implementation-ai-review-002",
+    "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_AI_REVIEW_002.md",
+    "title": "RP-007 implementation AI review 002",
+    "category": "Research packages",
+    "summary": "Internal AI source-only review found missing pair-outcome counts plus runner and manifest/receipt gaps. Counts were added, then a toy end-to-end check exposed summary-format divergence, corrected in packet 004.",
+    "primary_site": "net",
+    "sites": [
+      "org",
+      "net"
+    ],
+    "label": "Internal AI source review",
+    "recommended": true
+  },
+  {
     "key": "decision-0025-rp007-preparation-hash-snapshot",
     "path": "docs/decisions/DECISION-0025_RP007_PREPARATION_HASH_SNAPSHOT.md",
     "title": "Decision 0025 — accept RP-007 preparation hash snapshot",
@@ -46,7 +116,7 @@
     "path": "cycles/cycle-03/reviews/RP007_IMPLEMENTATION_REVIEW_PACKET_002.md",
     "title": "RP-007 implementation review packet 002",
     "category": "Research packages",
-    "summary": "Follow-up hash-bound review packet for revised producer and verifier sources after packet 001 findings. The new hashes have not received a second independent review.",
+    "summary": "Historical hash-bound review packet whose source-only follow-up found missing summary outcome counts. Those fields were corrected in packet 003 sources.",
     "primary_site": "net",
     "sites": [
       "org",
@@ -74,7 +144,7 @@
     "path": "research/RP007/producer.py",
     "title": "RP-007 producer source 001",
     "category": "Research packages",
-    "summary": "Preparation source for deterministic RP-007 evidence production. It has not been run on candidate inputs and still needs the durable capped runner.",
+    "summary": "Prepared deterministic RP-007 evidence source. Current summary fields were source-reviewed and toy tested. It has not been run on candidate inputs and still needs the durable capped runner.",
     "primary_site": "net",
     "sites": [
       "org",
@@ -88,7 +158,7 @@
     "path": "research/RP007/verifier.py",
     "title": "RP-007 independent verifier source 001",
     "category": "Research packages",
-    "summary": "Separate replay source for checking RP-007 evidence streams and certificates. It has not been run on candidate inputs and still needs complete manifest and receipt verification.",
+    "summary": "Prepared independent replay and exact evidence verifier. Current summary fields were source-reviewed and toy end-to-end tested. Candidate inputs remain unexecuted; complete manifest and receipt checks remain outstanding.",
     "primary_site": "net",
     "sites": [
       "org",
